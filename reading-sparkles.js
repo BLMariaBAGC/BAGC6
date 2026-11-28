@@ -22,6 +22,22 @@
       el.appendChild(s);
     });
   }
+  /* Two stars around the Journal of Dreams book (the clickable shape over the book). */
+  var MULTI=window.__rcMulti||[{id:'shape-1794440975250-11',spots:[{top:'6%',right:'14%',k:1.9},{bottom:'16%',left:'8%',k:1.3}]}];
+  function applyMulti(){
+    MULTI.forEach(function(m,j){
+      var el=document.querySelector('[data-element-id="'+m.id+'"]');
+      if(!el||el.querySelector(':scope > .rc-spark2'))return;
+      if(getComputedStyle(el).overflow==='hidden')el.style.overflow='visible';
+      m.spots.forEach(function(sp,i){
+        var s=document.createElement('span');s.className='rc-spark rc-spark2';s.innerHTML=SVG;
+        s.style.top=sp.top||'auto';s.style.right=sp.right||'auto';s.style.bottom=sp.bottom||'auto';s.style.left=sp.left||'auto';
+        var z='max(14px,calc('+(36*sp.k)+'px * var(--rck,.7)))';s.style.width=z;s.style.height=z;
+        s.style.animationDelay=(i*1.3+j*.5).toFixed(2)+'s';
+        el.appendChild(s);
+      });
+    });
+  }
   var pulsed=false;
   function pulse(){
     if(pulsed||!ARROW)return;
@@ -132,6 +148,32 @@
     o.querySelector('.rc-b2').onclick=function(){close(toBoard)};
     document.body.appendChild(o);requestAnimationFrame(function(){o.classList.add('on')});
   }
+  /* Journal of Dreams: the parchment pops up once per visit when the visitor enters the scene.
+     "Open the journal" brings the sparkling book into view. */
+  var JD=window.__rcJournal||{parch:'image-1794389552467-75',book:'shape-1794440975250-11'};
+  var jdShown=false,jdWas=false;
+  function goToEl(el,idHint){if(!el)return;
+    if(pz()){setTimeout(function(){panTo(el,idHint)},550);return}
+    var s=scroller();if(s){var y=el.getBoundingClientRect().top-s.getBoundingClientRect().top+s.scrollTop-80;try{s.scrollTo({top:Math.max(0,y),behavior:'smooth'})}catch(e){s.scrollTop=y}}}
+  function showJournal(src){
+    jdShown=true;
+    var o=document.createElement('div');o.className='rc-wel';o.setAttribute('role','dialog');o.setAttribute('aria-label','Welcome to the Journal of Dreams');
+    o.innerHTML='<div class="rc-wel-box"><img class="rc-parch" alt="The Journey of Dreams. Dare to dream, explore what is possible, and put your dreams into words." src="'+src+'">'+
+      '<button class="rc-wel-x" type="button" aria-label="Close" style="top:14%;right:9%"><img alt="" src="'+W.x+'"></button>'+
+      '<div class="rc-wel-btns"><button type="button" class="rc-b2">Open the journal</button></div></div>';
+    function close(then){o.classList.remove('on');setTimeout(function(){o.remove()},450);if(then)then()}
+    o.querySelector('.rc-wel-x').onclick=function(){close()};
+    o.querySelector('.rc-b2').onclick=function(){close(function(){goToEl(document.querySelector('[data-element-id="'+JD.book+'"]'),'rc-journal-book')})};
+    o.addEventListener('click',function(e){if(e.target===o)close()});
+    document.body.appendChild(o);requestAnimationFrame(function(){o.classList.add('on')});
+  }
+  setInterval(function(){
+    if(jdShown)return;
+    var e=JD.parch&&document.querySelector('[data-element-id="'+JD.parch+'"]');
+    var v=!!(e&&e.getBoundingClientRect().width&&getComputedStyle(e).visibility!=='hidden');
+    if(v&&!jdWas&&!document.querySelector('.rc-wel')){var im=e.querySelector('img');if(im&&im.src)showJournal(im.src)}
+    jdWas=v;
+  },200);
   /* Show as soon as the visitor is inside the Reading Cabin (no waiting for Rippily's scroll:
      the pop-up is fixed to the screen, so it does not matter where the room scrolls to). */
   var t0=Date.now();
@@ -142,5 +184,5 @@
     if(/Join the Ripple/.test(document.body.innerText.slice(0,4000)))return;
     showWelcome();
   },120);
-  apply();pulse();setInterval(function(){apply();pulse()},1000);
+  apply();applyMulti();pulse();setInterval(function(){apply();applyMulti();pulse()},1000);
 })();
