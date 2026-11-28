@@ -89,20 +89,28 @@
     var s=scroller();
     if(s){var y=b.getBoundingClientRect().top-s.getBoundingClientRect().top+s.scrollTop-20;try{s.scrollTo({top:Math.max(0,y),behavior:'smooth'})}catch(e){s.scrollTop=y}}
   }
-  /* Phones: when someone arrives in the Christmas Room (day or evening), bring the green
-     navigation board into view instead of leaving them on the floor where their seat is. */
-  var XB=W.xmasBoards||['embed-1795173322922-14','embed-1795180088276-13'],lastTouch=0,wasVis={};
-  document.addEventListener('touchstart',function(){lastTouch=Date.now()},{passive:true,capture:true});
+  /* Christmas Room (day or evening): when someone arrives, show the top of the scene, where the
+     green navigation board is in view. Waits for Rippily to finish moving to the visitor's seat,
+     and leaves people alone if they start scrolling themselves. Watches the board back arrows
+     (embeds have no element in the live room). */
+  var XB=W.xmasMarks||['image-1795880481777-113','image-1795880561913-114'],lastUser=0,wasVis={};
+  ['touchstart','wheel','pointerdown','keydown'].forEach(function(n){document.addEventListener(n,function(){lastUser=Date.now()},{passive:true,capture:true})});
   setInterval(function(){
-    if(!pz())return;
     XB.forEach(function(id){
       var e=document.querySelector('[data-element-id="'+id+'"]');
       var v=!!(e&&e.getBoundingClientRect().width&&getComputedStyle(e).visibility!=='hidden');
       if(v&&!wasVis[id]){var t0=Date.now();
-        [1300,2300].forEach(function(d){setTimeout(function(){if(lastTouch>t0+200)return;panTo(e,'rc-xmas-'+id)},d)})}
+        [900,1800].forEach(function(d){setTimeout(function(){if(lastUser>t0+400)return;
+          if(pz()){panTop();return}
+          var sc=scroller();if(sc){try{sc.scrollTo({top:0,behavior:'smooth'})}catch(x){sc.scrollTop=0}}},d)})}
       wasVis[id]=v;
     });
   },250);
+  /* Make the board back arrows stand out on the pale green boards (darker disc and shadow). */
+  var ARW=W.boardArrows||['image-1795880481777-113','image-1795880561913-114'];
+  var acss=document.createElement('style');
+  acss.textContent=ARW.map(function(id){return '[data-element-id="'+id+'"] img'}).join(',')+'{filter:brightness(.5) saturate(2.2) contrast(1.3) drop-shadow(0 3px 6px rgba(0,0,0,.55))}';
+  document.head.appendChild(acss);
   /* Small "Map of the cabin" thumbnail beside the top parchment. Click = glide to the green board. */
   var tcss=document.createElement('style');
   tcss.textContent=
