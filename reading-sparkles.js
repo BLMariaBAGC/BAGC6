@@ -160,10 +160,11 @@
     var o=document.createElement('div');o.className='rc-wel';o.setAttribute('role','dialog');o.setAttribute('aria-label','Welcome to the Journal of Dreams');
     o.innerHTML='<div class="rc-wel-box"><img class="rc-parch" alt="The Journey of Dreams. Dare to dream, explore what is possible, and put your dreams into words." src="'+src+'">'+
       '<button class="rc-wel-x" type="button" aria-label="Close" style="top:14%;right:9%"><img alt="" src="'+W.x+'"></button>'+
-      '<div class="rc-wel-btns"><button type="button" class="rc-b2">Open the journal</button></div></div>';
+      '<div class="rc-wel-btns"><button type="button" class="rc-b2">Open the journal</button><button type="button" class="rc-b1 rc-neb">Open the nebula</button></div></div>';
     function close(then){o.classList.remove('on');setTimeout(function(){o.remove()},450);if(then)then()}
     o.querySelector('.rc-wel-x').onclick=function(){close()};
     o.querySelector('.rc-b2').onclick=function(){close(function(){goToEl(document.querySelector('[data-element-id="'+JD.book+'"]'),'rc-journal-book')})};
+    o.querySelector('.rc-neb').onclick=function(){close(function(){glideTo(0)})};
     o.addEventListener('click',function(e){if(e.target===o)close()});
     document.body.appendChild(o);requestAnimationFrame(function(){o.classList.add('on')});
   }
