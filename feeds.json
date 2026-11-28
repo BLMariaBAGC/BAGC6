@@ -1,6 +1,15 @@
 {
-  "updated": "28 Nov 2026, 09:47 UTC",
+  "updated": "28 Nov 2026, 15:30 UTC",
   "articles": [
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "A single psychedelic dose may relieve depression in just 48 hours",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm",
+      "date": "27 Nov 2026",
+      "excerpt": "A single dose of psilocybin, the psychedelic compound in magic mushrooms, significantly reduced depressive symptoms within days, with patients reporting benefits lasting more than three months. The findings suggest a promising fast-acting a",
+      "image": ""
+    },
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
@@ -62,15 +71,6 @@
       "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
       "date": "25 Nov 2026",
       "excerpt": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular surroundings could help explain",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Scientists discover a new type of depression that common antidepressants struggle to treat",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261123005352.htm",
-      "date": "24 Nov 2026",
-      "excerpt": "Researchers have discovered a new subtype of depression that may affect nearly one in four people with severe, recurrent, or persistent depression. Known as \"circadian depression,\" it is linked to the body's internal clock and is associated",
       "image": ""
     },
     {
