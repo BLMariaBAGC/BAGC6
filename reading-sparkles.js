@@ -54,15 +54,38 @@
   document.head.appendChild(wcss);
   var shown=false;
   function sa(){return document.querySelector('.scroll-area')}
+  /* Phones and tablets: Rippily shows the room inside a pinch-zoom panel that moves by its own
+     panning, not by normal scrolling. Never scroll it natively (that froze the room); ask Rippily
+     to pan instead, exactly as its own "Go To" action does. */
+  function pz(){return document.querySelector('.pinch-zoom-container')}
+  function unstick(c){if(!c)return;[c].concat([].slice.call(c.querySelectorAll('*'),0,60)).forEach(function(n){if(n.scrollTop)n.scrollTop=0;if(n.scrollLeft)n.scrollLeft=0})}
+  function panTo(el,idHint){var c=pz();if(!c||!el)return false;unstick(c);if(!el.id)el.id=idHint;
+    c.dispatchEvent(new CustomEvent('rippily:pan-to-element',{detail:{elementId:el.id}}));return true}
+  function panTop(){var c=pz();if(!c)return false;unstick(c);c.dispatchEvent(new CustomEvent('rippily:pan-to-top'));return true}
   function scroller(){var x=sa();if(x&&x.scrollHeight>x.clientHeight+5)return x;return null}
-  function glideTo(y){var s=scroller();if(s){try{s.scrollTo({top:y,behavior:'smooth'})}catch(e){s.scrollTop=y}return}
-    var c=W.board&&document.querySelector('[data-element-id="'+W.board+'"]');c=c&&c.offsetParent;if(c)try{c.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}}
+  function glideTo(y){if(pz()){setTimeout(panTop,550);return}
+    var s=scroller();if(s){try{s.scrollTo({top:y,behavior:'smooth'})}catch(e){s.scrollTop=y}}}
   function toBoard(){
-    var s=scroller(),b=W.board&&document.querySelector('[data-element-id="'+W.board+'"]');
+    var b=W.board&&document.querySelector('[data-element-id="'+W.board+'"]');
     if(!b){glideTo(0);return}
-    if(s){var y=b.getBoundingClientRect().top-s.getBoundingClientRect().top+s.scrollTop-20;try{s.scrollTo({top:Math.max(0,y),behavior:'smooth'})}catch(e){s.scrollTop=y}return}
-    try{b.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){b.scrollIntoView()}
+    if(pz()){setTimeout(function(){panTo(b,'rc-explore-board')},550);return}
+    var s=scroller();
+    if(s){var y=b.getBoundingClientRect().top-s.getBoundingClientRect().top+s.scrollTop-20;try{s.scrollTo({top:Math.max(0,y),behavior:'smooth'})}catch(e){s.scrollTop=y}}
   }
+  /* Phones: when someone arrives in the Christmas Room (day or evening), bring the green
+     navigation board into view instead of leaving them on the floor where their seat is. */
+  var XB=W.xmasBoards||['embed-1795173322922-14','embed-1795180088276-13'],lastTouch=0,wasVis={};
+  document.addEventListener('touchstart',function(){lastTouch=Date.now()},{passive:true,capture:true});
+  setInterval(function(){
+    if(!pz())return;
+    XB.forEach(function(id){
+      var e=document.querySelector('[data-element-id="'+id+'"]');
+      var v=!!(e&&e.getBoundingClientRect().width&&getComputedStyle(e).visibility!=='hidden');
+      if(v&&!wasVis[id]){var t0=Date.now();
+        [1300,2300].forEach(function(d){setTimeout(function(){if(lastTouch>t0+200)return;panTo(e,'rc-xmas-'+id)},d)})}
+      wasVis[id]=v;
+    });
+  },250);
   /* Small "Map of the cabin" thumbnail beside the top parchment. Click = glide to the green board. */
   var tcss=document.createElement('style');
   tcss.textContent=
