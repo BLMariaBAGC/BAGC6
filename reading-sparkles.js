@@ -23,7 +23,8 @@
     });
   }
   /* Two stars around the Journal of Dreams book (the clickable shape over the book). */
-  var MULTI=window.__rcMulti||[{id:'shape-1794440975250-11',spots:[{top:'6%',right:'14%',k:1.9},{bottom:'16%',left:'8%',k:1.3}]}];
+  /* Placed on the Journal of Dreams band picture itself (the clickable shape over the book is hidden). */
+  var MULTI=window.__rcMulti||[{id:'image-1794389512290-74',spots:[{top:'5%',left:'84%',k:1.9},{top:'70%',left:'70%',k:1.3}]}];
   function applyMulti(){
     MULTI.forEach(function(m,j){
       var el=document.querySelector('[data-element-id="'+m.id+'"]');
@@ -163,7 +164,7 @@
       '<div class="rc-wel-btns"><button type="button" class="rc-b2">Open the journal</button><button type="button" class="rc-b1 rc-neb">Open the nebula</button></div></div>';
     function close(then){o.classList.remove('on');setTimeout(function(){o.remove()},450);if(then)then()}
     o.querySelector('.rc-wel-x').onclick=function(){close()};
-    o.querySelector('.rc-b2').onclick=function(){close(function(){goToEl(document.querySelector('[data-element-id="'+JD.book+'"]'),'rc-journal-book')})};
+    o.querySelector('.rc-b2').onclick=function(){close(function(){try{window.dispatchEvent(new Event('jod-open'))}catch(e){}})};
     o.querySelector('.rc-neb').onclick=function(){close(function(){glideTo(0)})};
     o.addEventListener('click',function(e){if(e.target===o)close()});
     document.body.appendChild(o);requestAnimationFrame(function(){o.classList.add('on')});
