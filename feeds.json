@@ -1,6 +1,24 @@
 {
-  "updated": "29 Nov 2026, 05:38 UTC",
+  "updated": "29 Nov 2026, 15:02 UTC",
   "articles": [
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+      "date": "29 Nov 2026",
+      "excerpt": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each d",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Memory loss may not be the first warning sign of Alzheimer’s",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+      "date": "29 Nov 2026",
+      "excerpt": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory impairment. Calming an overa",
+      "image": ""
+    },
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
@@ -53,24 +71,6 @@
       "link": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
       "date": "26 Nov 2026",
       "excerpt": "A major new study challenges a long-standing assumption about how the brain works, revealing that most neurons are versatile multitaskers rather than highly specialized workers. By analyzing recordings from 43 regions of the mouse brain, re",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "One type of physical activity is linked to a 20% higher dementia risk",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045246.htm",
-      "date": "27 Nov 2026",
-      "excerpt": "A massive study has revealed that exercising for pleasure and performing physical labor at work may have surprisingly different implications for brain health. While recreational exercise was linked to a 24% lower dementia risk, physically d",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Stanford scientists discover 3 hidden brain types behind ADHD and anxiety",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
-      "date": "24 Nov 2026",
-      "excerpt": "An AI-powered analysis of thousands of children's brain scans has revealed three distinct brain types underlying ADHD and anxiety that do not neatly fit traditional diagnoses. These hidden biological patterns can appear before a diagnosis i",
       "image": ""
     },
     {
@@ -202,6 +202,15 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "date": "29 Nov 2026",
+      "excerpt": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
       "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
       "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
       "date": "26 Nov 2026",
@@ -234,15 +243,6 @@
       "date": "26 Nov 2026",
       "excerpt": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c76/live/9f54a560-e956-11f1-a629-63e812fa871f.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "date": "27 Nov 2026",
-      "excerpt": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4715/live/6ec7a880-ea5e-11f1-99b6-a35a62fa4264.png"
     },
     {
       "source": "BBC Business",
