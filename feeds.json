@@ -1,6 +1,15 @@
 {
-  "updated": "28 Nov 2026, 23:25 UTC",
+  "updated": "29 Nov 2026, 05:38 UTC",
   "articles": [
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Brain scans reveal that autistic brains are far more diverse than expected",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
+      "date": "28 Nov 2026",
+      "excerpt": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the ke",
+      "image": ""
+    },
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
@@ -62,15 +71,6 @@
       "link": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
       "date": "24 Nov 2026",
       "excerpt": "An AI-powered analysis of thousands of children's brain scans has revealed three distinct brain types underlying ADHD and anxiety that do not neatly fit traditional diagnoses. These hidden biological patterns can appear before a diagnosis i",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-      "date": "25 Nov 2026",
-      "excerpt": "A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular surroundings could help explain",
       "image": ""
     },
     {
