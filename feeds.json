@@ -1,6 +1,15 @@
 {
-  "updated": "30 Nov 2026, 06:12 UTC",
+  "updated": "30 Nov 2026, 20:48 UTC",
   "articles": [
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "600 years of collective happiness research points to one surprisingly simple secret",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+      "date": "30 Nov 2026",
+      "excerpt": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through",
+      "image": ""
+    },
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
@@ -65,12 +74,30 @@
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "For decades, scientists may have misunderstood how brain cells work",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
-      "date": "26 Nov 2026",
-      "excerpt": "A major new study challenges a long-standing assumption about how the brain works, revealing that most neurons are versatile multitaskers rather than highly specialized workers. By analyzing recordings from 43 regions of the mouse brain, re",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "The Cost of Avoiding Difficult Conversations",
+      "link": "/2026/11/what-goes-unsaid-could-undermine-your-leadership",
+      "date": "30 Nov 2026",
+      "excerpt": "An HBR Executive Masterclass with HBS senior lecturer Christina Wing.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "An AI Supplier Wants Your Data. Here’s How to Negotiate.",
+      "link": "/2026/11/an-ai-supplier-wants-your-data-heres-how-to-negotiate",
+      "date": "30 Nov 2026",
+      "excerpt": "Lessons from an analysis of 28 companies’ agreements.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Most CEOs Join the Board When They Step Down. That’s a Mistake.",
+      "link": "/2026/11/most-ceos-join-the-board-when-they-step-down-thats-a-mistake",
+      "date": "30 Nov 2026",
+      "excerpt": "Tim Cook’s decision to stay on at Apple could make it harder for John Ternus to take charge.",
       "image": ""
     },
     {
@@ -98,51 +125,6 @@
       "link": "/2026/11/11-24-agenda",
       "date": "25 Nov 2026",
       "excerpt": "Four strategies to speed up AI adoption among reticent employees.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Leading Others Without Losing Yourself",
-      "link": "/2026/11/leading-others-without-losing-yourself",
-      "date": "25 Nov 2026",
-      "excerpt": "An HBR Executive Live with professor and author Arthur C. Brooks",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Research: When Leaders Practice Gratitude, It Spreads Through Their Organization",
-      "link": "/2026/11/research-when-leaders-practice-gratitude-it-spreads-through-their-organization",
-      "date": "25 Nov 2026",
-      "excerpt": "A new study finds that when leaders express gratitude, it helps employees notice the good in their own lives.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Innovation Summit 2026: FedEx’s Raj Subramaniam on Innovating at the Speed of Global Commerce",
-      "link": "/podcast/2026/11/innovation-summit-2026-fedexs-raj-subramaniam-on-innovating-at-the-speed-of-global-commerce",
-      "date": "25 Nov 2026",
-      "excerpt": "A conversation with the shipping leader about staying customer-centric in a time of geopolitical and technological transformation.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Do Your Employees Want Time or Money?",
-      "link": "/2026/11/do-your-employees-want-time-or-money",
-      "date": "24 Nov 2026",
-      "excerpt": "Research on the &#8220;motivational mismatches&#8221; that plague workplace wellness programs, plus other new articles featured in The Insider newsletter.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "What Will You Stop Doing Under Your New Strategy?",
-      "link": "/2026/11/what-will-you-stop-doing-under-your-new-strategy",
-      "date": "24 Nov 2026",
-      "excerpt": "Leaders must make deliberate trade-offs to turn strategic priorities into results.",
       "image": ""
     },
     {
@@ -202,47 +184,47 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
+      "title": "Should I fix my energy bill? Four things to consider as prices soar",
+      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "date": "30 Nov 2026",
+      "excerpt": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "date": "30 Nov 2026",
+      "excerpt": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
       "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
       "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
       "date": "30 Nov 2026",
       "excerpt": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-      "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "title": "East Midlands Railway to enter public ownership in May",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
       "date": "30 Nov 2026",
-      "excerpt": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fb1/live/85706b60-ec1d-11f1-b11d-3991e70125bb.jpg"
+      "excerpt": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98ac/live/9160add0-c3e7-11f1-bc2e-018d645d8d21.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "What's a tax code? And why you should check yours",
+      "title": "Are you paying too much tax? Here's how to check",
       "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
       "date": "30 Nov 2026",
       "excerpt": "Millions of people will receive their tax code digitally rather than through the post from February.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a274/live/2ad6c660-ea5e-11f1-89b9-f318b11567ea.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-      "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "date": "29 Nov 2026",
-      "excerpt": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
-      "date": "28 Nov 2026",
-      "excerpt": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bf6/live/878d30a0-ea4b-11f1-b220-b9f21129b546.jpg"
     },
     {
       "source": "BBC Business",
