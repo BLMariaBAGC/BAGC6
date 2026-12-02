@@ -1,5 +1,5 @@
 {
-  "updated": "01 Dec 2026, 10:22 UTC",
+  "updated": "02 Dec 2026, 10:06 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -8,6 +8,15 @@
       "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
       "date": "30 Nov 2026",
       "excerpt": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "A tiny electronic device that learns like the brain could transform AI",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+      "date": "1 Dec 2026",
+      "excerpt": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and sy",
       "image": ""
     },
     {
@@ -65,12 +74,30 @@
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Scientists identify two ages when children may be most vulnerable to screen time",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
-      "date": "26 Nov 2026",
-      "excerpt": "Scientists have identified two potentially critical periods when screen time may be especially detrimental to children's learning and memory: infancy and the start of formal schooling. Greater screen exposure during these developmental wind",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "AI Agents Are Changing Cybersecurity Risk",
+      "link": "/2026/12/ai-agents-are-changing-cybersecurity-risk",
+      "date": "1 Dec 2026",
+      "excerpt": "They can discover your company’s exposed credentials, vulnerable services, or poorly governed automated systems—even when they’re pursuing a different target.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "The Ripple Effects of Gratitude",
+      "link": "/2026/12/the-ripple-effects-of-gratitude",
+      "date": "1 Dec 2026",
+      "excerpt": "Gratitude can catalyze a healthy workplace culture—but only if employees have the time and space to notice it.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Hierarchies Aren’t Bad. Most Just Need Fixing.",
+      "link": "/podcast/2026/12/hierarchies-arent-bad-most-just-need-fixing",
+      "date": "1 Dec 2026",
+      "excerpt": "A conversation with professor of organizational behavior Nir Halevy on the structures, systems, and culture that help businesses thrive.",
       "image": ""
     },
     {
@@ -80,51 +107,6 @@
       "link": "/2026/11/what-goes-unsaid-could-undermine-your-leadership",
       "date": "30 Nov 2026",
       "excerpt": "An HBR Executive Masterclass with HBS senior lecturer Christina Wing.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "An AI Supplier Wants Your Data. Here’s How to Negotiate.",
-      "link": "/2026/11/an-ai-supplier-wants-your-data-heres-how-to-negotiate",
-      "date": "30 Nov 2026",
-      "excerpt": "Lessons from an analysis of 28 companies’ agreements.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Most CEOs Join the Board When They Step Down. That’s a Mistake.",
-      "link": "/2026/11/most-ceos-join-the-board-when-they-step-down-thats-a-mistake",
-      "date": "30 Nov 2026",
-      "excerpt": "Tim Cook’s decision to stay on at Apple could make it harder for John Ternus to take charge.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Gen AI Is Giving Superstar Companies an Even Bigger Edge",
-      "link": "/2026/11/gen-ai-is-giving-superstar-companies-an-even-bigger-edge",
-      "date": "27 Nov 2026",
-      "excerpt": "New research shows that big firms’ AI-ready workforces, data expertise, and operational-know-how have further widened the gap between superstars and their competitors.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "The 10 Most Popular HBR Articles of November 2026",
-      "link": "/2026/11/the-10-most-popular-hbr-articles-of-november-2026",
-      "date": "27 Nov 2026",
-      "excerpt": "The human-in-the-loop fallacy, tanking employee engagement, time-based rewards, and more.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "When Your Employees Resist AI",
-      "link": "/2026/11/11-24-agenda",
-      "date": "25 Nov 2026",
-      "excerpt": "Four strategies to speed up AI adoption among reticent employees.",
       "image": ""
     },
     {
@@ -184,56 +166,56 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-      "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-      "date": "1 Dec 2026",
-      "excerpt": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg"
+      "title": "Britons advised to open second bank account in case of cyber attack",
+      "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+      "date": "2 Dec 2026",
+      "excerpt": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4563/live/6eaec1a0-ee35-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "How Nvidia became a money-making machine worth trillions",
-      "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-      "date": "1 Dec 2026",
-      "excerpt": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png"
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "date": "2 Dec 2026",
+      "excerpt": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/481d/live/735a1ab0-ee08-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Thames Water's lenders submit last ditch rescue plan",
-      "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-      "date": "1 Dec 2026",
-      "excerpt": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7671/live/8aad8a00-ece9-11f1-bea7-dbdff43ac2cf.jpg"
+      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+      "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+      "date": "2 Dec 2026",
+      "excerpt": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b67/live/247d19d0-ede8-11f1-8f7f-9f802976b4bc.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-      "date": "1 Dec 2026",
-      "excerpt": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7586/live/0cd05a20-ed4a-11f1-a094-5fdc692f3e33.jpg"
+      "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+      "date": "2 Dec 2026",
+      "excerpt": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2d8/live/c6c3f480-ee19-11f1-83d7-ad6ae28802fd.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "We want action not words, says Post Office Horizon scandal victim as investigation focuses on 15 suspects",
-      "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-      "date": "1 Dec 2026",
-      "excerpt": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1974/live/f9e32e00-ed5e-11f1-9bb9-6fa67422c9c5.jpg"
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "date": "2 Dec 2026",
+      "excerpt": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "US issues rare warning over risks of doing business in China",
-      "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-      "date": "1 Dec 2026",
-      "excerpt": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png"
+      "title": "Could hackers take control of your car?",
+      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "date": "2 Dec 2026",
+      "excerpt": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg"
     }
   ]
 }
