@@ -1,5 +1,5 @@
 {
-  "updated": "02 Dec 2026, 10:06 UTC",
+  "updated": "03 Dec 2026, 14:28 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -13,10 +13,37 @@
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
+      "title": "Low vitamin D levels may be costing you sleep every night",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
+      "date": "2 Dec 2026",
+      "excerpt": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of n",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+      "date": "3 Dec 2026",
+      "excerpt": "A single 20-minute workout can trigger a surge of activity in brain networks involved in learning and memory. Using implanted electrodes, scientists directly observed exercise-induced bursts of brain waves traveling from the hippocampus to ",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
       "title": "A tiny electronic device that learns like the brain could transform AI",
       "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
       "date": "1 Dec 2026",
       "excerpt": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and sy",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+      "date": "2 Dec 2026",
+      "excerpt": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastom",
       "image": ""
     },
     {
@@ -40,73 +67,73 @@
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
-      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-      "date": "30 Nov 2026",
-      "excerpt": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of ele",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Memory loss may not be the first warning sign of Alzheimer’s",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
-      "date": "29 Nov 2026",
-      "excerpt": "Alzheimer’s disease may begin undermining the brain’s ability to adapt long before it affects memory. Researchers discovered that animal models struggled with changing rules months before showing signs of memory impairment. Calming an overa",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Brain scans reveal that autistic brains are far more diverse than expected",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
-      "date": "28 Nov 2026",
-      "excerpt": "Brain scans taken during movie viewing revealed that people with and without autism process the same scenes surprisingly similarly on average, but individual responses vary much more among those with autism. The findings suggest that the ke",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "A single psychedelic dose may relieve depression in just 48 hours",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm",
-      "date": "27 Nov 2026",
-      "excerpt": "A single dose of psilocybin, the psychedelic compound in magic mushrooms, significantly reduced depressive symptoms within days, with patients reporting benefits lasting more than three months. The findings suggest a promising fast-acting a",
+      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "date": "2 Dec 2026",
+      "excerpt": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating lea",
       "image": ""
     },
     {
       "source": "Harvard Business Review",
       "feedId": "hbr",
-      "title": "AI Agents Are Changing Cybersecurity Risk",
-      "link": "/2026/12/ai-agents-are-changing-cybersecurity-risk",
-      "date": "1 Dec 2026",
-      "excerpt": "They can discover your company’s exposed credentials, vulnerable services, or poorly governed automated systems—even when they’re pursuing a different target.",
+      "title": "Innovation Summit 2026: HCLTech’s C Vijayakumar on Pivoting for the AI Era",
+      "link": "/podcast/2026/12/innovation-summit-2026-hcltechs-c-vijayakumar-on-pivoting-for-the-ai-era",
+      "date": "3 Dec 2026",
+      "excerpt": "A conversation with the leader of a multinational tech firm about how AI systems can enable companies to do more with less.",
       "image": ""
     },
     {
       "source": "Harvard Business Review",
       "feedId": "hbr",
-      "title": "The Ripple Effects of Gratitude",
-      "link": "/2026/12/the-ripple-effects-of-gratitude",
-      "date": "1 Dec 2026",
-      "excerpt": "Gratitude can catalyze a healthy workplace culture—but only if employees have the time and space to notice it.",
+      "title": "Can Nvidia’s Board Govern Jensen Huang?",
+      "link": "/2026/12/can-nvidias-board-govern-jensen-huang",
+      "date": "2 Dec 2026",
+      "excerpt": "A Q&#38;A with Harvard Business School professor Lynn S. Paine.",
       "image": ""
     },
     {
       "source": "Harvard Business Review",
       "feedId": "hbr",
-      "title": "Hierarchies Aren’t Bad. Most Just Need Fixing.",
-      "link": "/podcast/2026/12/hierarchies-arent-bad-most-just-need-fixing",
-      "date": "1 Dec 2026",
-      "excerpt": "A conversation with professor of organizational behavior Nir Halevy on the structures, systems, and culture that help businesses thrive.",
+      "title": "What Warren Buffett Taught Us About Management",
+      "link": "/2026/12/what-warren-buffett-taught-us-about-management",
+      "date": "2 Dec 2026",
+      "excerpt": "Six articles from the HBR archive that explore his unique approach to leadership, investing for the long term, and writing to shareholders in plain English.",
       "image": ""
     },
     {
       "source": "Harvard Business Review",
       "feedId": "hbr",
-      "title": "The Cost of Avoiding Difficult Conversations",
-      "link": "/2026/11/what-goes-unsaid-could-undermine-your-leadership",
-      "date": "30 Nov 2026",
-      "excerpt": "An HBR Executive Masterclass with HBS senior lecturer Christina Wing.",
+      "title": "Companies Are Cutting Design Budgets to Pay for AI—and It’s Costing Them",
+      "link": "/2026/12/companies-are-cutting-design-budgets-to-pay-for-ai-and-its-costing-them",
+      "date": "2 Dec 2026",
+      "excerpt": "New research confirms that design-led companies outperform their industry peers in both revenue growth and shareholder returns.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "AI Makes Individuals Faster but Teams Slower",
+      "link": "/2026/12/ai-makes-individuals-faster-but-teams-slower",
+      "date": "2 Dec 2026",
+      "excerpt": "A new survey finds that AI is creating more work than it eliminates. It also reveals how high-performing teams avoid this trap.",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "How is AI changing management consultancy?",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/02/how-is-ai-changing-management-consultancy/",
+      "date": "2 Dec 2026",
+      "excerpt": "Consultancies are often at the forefront of technological change. They both embrace new technologies in their own processes and are expected to be able to explain their value to clients. Responding to an event at LSE looking at how technolo",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "How does competition transform high-speed rail?",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/02/how-does-competition-transform-high-speed-rail/",
+      "date": "2 Dec 2026",
+      "excerpt": "Two train crashes in Spain this year have ignited debate about the wisdom of multiple operators running high-speed rail services. In looking at the cases for and against liberalisation Francesca Pagliara argues that the challenge is not sim",
       "image": ""
     },
     {
@@ -146,76 +173,58 @@
       "image": ""
     },
     {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Half of Europe backs climate policy – only Germany acts on it",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/11/19/cop31-half-of-europe-backs-climate-policy-only-germany-acts-on-it/",
-      "date": "19 Nov 2026",
-      "excerpt": "European sustainability communication is still largely addressed to a single, average citizen. But that average citizen does not exist. New evidence suggests the gap between what Europeans say about climate and what they do is not primarily",
-      "image": "https://blogsmedia.lse.ac.uk/blogs.dir/99/files/2026/11/Figure1-1024x591.png"
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "The policy tests facing governments in the age of AI",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/11/19/the-policy-tests-facing-governments-in-the-age-of-ai/",
-      "date": "19 Nov 2026",
-      "excerpt": "Artificial intelligence is global. But its potential impacts vary enormously between economies. How can all governments make the most of technological change, regardless of their stage of development? Era Dabla Norris of the International M",
-      "image": "https://blogsmedia.lse.ac.uk/blogs.dir/99/files/2026/11/Slide-two-2-1024x538.jpg"
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "date": "3 Dec 2026",
+      "excerpt": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Britons advised to open second bank account in case of cyber attack",
-      "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-      "date": "2 Dec 2026",
-      "excerpt": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4563/live/6eaec1a0-ee35-11f1-a094-5fdc692f3e33.jpg"
+      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "date": "3 Dec 2026",
+      "excerpt": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "date": "2 Dec 2026",
-      "excerpt": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/481d/live/735a1ab0-ee08-11f1-99b6-a35a62fa4264.jpg"
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "date": "3 Dec 2026",
+      "excerpt": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-      "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-      "date": "2 Dec 2026",
-      "excerpt": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b67/live/247d19d0-ede8-11f1-8f7f-9f802976b4bc.jpg"
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "date": "3 Dec 2026",
+      "excerpt": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-      "date": "2 Dec 2026",
-      "excerpt": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2d8/live/c6c3f480-ee19-11f1-83d7-ad6ae28802fd.jpg"
+      "title": "'It used to be against my morals': The young defence entrepreneurs",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+      "date": "3 Dec 2026",
+      "excerpt": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11ef/live/46ae1df0-ed62-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-      "date": "2 Dec 2026",
-      "excerpt": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Could hackers take control of your car?",
-      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-      "date": "2 Dec 2026",
-      "excerpt": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg"
+      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+      "link": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+      "date": "3 Dec 2026",
+      "excerpt": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/795d/live/ab0ee520-eefe-11f1-99a1-253766e7ad8b.jpg"
     }
   ]
 }
