@@ -1,5 +1,5 @@
 {
-  "updated": "03 Dec 2026, 14:28 UTC",
+  "updated": "04 Dec 2026, 08:51 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -17,6 +17,24 @@
       "link": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
       "date": "2 Dec 2026",
       "excerpt": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of n",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
+      "date": "3 Dec 2026",
+      "excerpt": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but a",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+      "date": "3 Dec 2026",
+      "excerpt": "New research suggests that the brain may be the hidden engine behind the body's ability to build endurance through exercise. Scientists discovered that activating a specific brain circuit enhanced the benefits of physical training, while si",
       "image": ""
     },
     {
@@ -56,21 +74,21 @@
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "LSD and psilocybin leave surprisingly different marks on the brain",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
-      "date": "29 Nov 2026",
-      "excerpt": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each d",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Board Reviews Should Look Beyond the Boardroom",
+      "link": "/2026/12/board-reviews-should-look-beyond-the-boardroom",
+      "date": "3 Dec 2026",
+      "excerpt": "Why evaluations often fall short—and how to do better.",
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-      "date": "2 Dec 2026",
-      "excerpt": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating lea",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Research: How Companies Are Organizing Work Around Agents",
+      "link": "/2026/12/research-how-companies-are-organizing-work-around-agents",
+      "date": "3 Dec 2026",
+      "excerpt": "Lessons from Cisco, Virgin Atlantic, and Chatham Financial.",
       "image": ""
     },
     {
@@ -175,56 +193,56 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-      "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-      "date": "3 Dec 2026",
-      "excerpt": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg"
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "date": "4 Dec 2026",
+      "excerpt": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-      "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
       "date": "3 Dec 2026",
-      "excerpt": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg"
+      "excerpt": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "date": "3 Dec 2026",
-      "excerpt": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg"
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "date": "4 Dec 2026",
+      "excerpt": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-      "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-      "date": "3 Dec 2026",
-      "excerpt": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg"
+      "title": "Number of billionaires hits record high, banking giant says",
+      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "date": "4 Dec 2026",
+      "excerpt": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "'It used to be against my morals': The young defence entrepreneurs",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "date": "3 Dec 2026",
-      "excerpt": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11ef/live/46ae1df0-ed62-11f1-99b6-a35a62fa4264.jpg"
+      "title": "'Don't make it too personal': What's the secret to a good Secret Santa present?",
+      "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "date": "4 Dec 2026",
+      "excerpt": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0d4/live/b9a386b0-eda3-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
-      "link": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-      "date": "3 Dec 2026",
-      "excerpt": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/795d/live/ab0ee520-eefe-11f1-99a1-253766e7ad8b.jpg"
+      "title": "Why people see totally different social media comments",
+      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "date": "4 Dec 2026",
+      "excerpt": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg"
     }
   ]
 }
