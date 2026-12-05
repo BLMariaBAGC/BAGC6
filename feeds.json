@@ -1,5 +1,5 @@
 {
-  "updated": "05 Dec 2026, 02:14 UTC",
+  "updated": "05 Dec 2026, 12:55 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -137,6 +137,60 @@
       "image": ""
     },
     {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "How venture capital keeps AI a man’s world",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/04/how-venture-capital-keeps-ai-a-mans-world/",
+      "date": "4 Dec 2026",
+      "excerpt": "Tech bros have colonised the AI landscape, both as investors and the startups they fund. The result, Judy Wajcman argues, is a world designed by and for men. Earlier this year audiences flocked to see You Can See Everything a documentary ab",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "AI and the future of work – why human rights shouldn’t be an afterthought",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/04/considering-human-rights-in-ai-and-the-future-of-work/",
+      "date": "4 Dec 2026",
+      "excerpt": "The future of work is not determined by technology alone. It is being shaped by the policy choices being made today. Peggy Hicks of UN Human Rights argues that human rights principles, frameworks and legislation give us a practical framewor",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "To preserve expertise, firms must make time for work without AI",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/03/to-preserve-expertise-firms-must-make-time-for-work-without-ai/",
+      "date": "3 Dec 2026",
+      "excerpt": "Generative AI can lift measured output while expertise quietly erodes. One of the simplest safeguards is to have people do part of their work without AI and to check how well they do. Drawing on her research with colleagues on how skills ch",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "How is AI changing management consultancy?",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/02/how-is-ai-changing-management-consultancy/",
+      "date": "2 Dec 2026",
+      "excerpt": "Consultancies are often at the forefront of technological change. They both embrace new technologies in their own processes and are expected to be able to explain their value to clients. Responding to an event at LSE looking at how technolo",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "How does competition transform high-speed rail?",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/02/how-does-competition-transform-high-speed-rail/",
+      "date": "2 Dec 2026",
+      "excerpt": "Two train crashes in Spain this year have ignited debate about the wisdom of multiple operators running high-speed rail services. In looking at the cases for and against liberalisation Francesca Pagliara argues that the challenge is not sim",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "How workplaces can promote the productivity of gender minorities",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/11/30/how-workplaces-can-promote-the-productivity-of-gender-minorities/",
+      "date": "30 Nov 2026",
+      "excerpt": "Workplaces strive to create environments where all workers can maximise their productivity. But these efforts tend to ignore the way in which work and workplaces are gendered, which can undermine productivity for some workers. Anne Theuniss",
+      "image": ""
+    },
+    {
       "source": "BBC Business",
       "feedId": "bbc",
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
@@ -150,7 +204,7 @@
       "feedId": "bbc",
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "date": "4 Dec 2026",
+      "date": "5 Dec 2026",
       "excerpt": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
     },
