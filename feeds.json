@@ -1,6 +1,33 @@
 {
-  "updated": "08 Dec 2026, 04:47 UTC",
+  "updated": "08 Dec 2026, 17:39 UTC",
   "articles": [
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "People with dementia who carry extra weight may live longer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
+      "date": "8 Dec 2026",
+      "excerpt": "People who are overweight or obese when diagnosed with dementia may live longer than those of normal weight, with researchers finding up to a 27% lower risk of death. Extra energy reserves and muscle mass could help explain this surprising ",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+      "date": "8 Dec 2026",
+      "excerpt": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerou",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Your brain has a hidden filter that helps decide which memories to keep",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+      "date": "8 Dec 2026",
+      "excerpt": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions about how memories form and rev",
+      "image": ""
+    },
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
@@ -47,30 +74,21 @@
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Scientists discover a hidden brain circuit that makes exercise more effective",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
-      "date": "3 Dec 2026",
-      "excerpt": "New research suggests that the brain may be the hidden engine behind the body's ability to build endurance through exercise. Scientists discovered that activating a specific brain circuit enhanced the benefits of physical training, while si",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Inside Bairong’s Bet On A Performance-Based AI Workforce",
+      "link": "/podcast/2026/12/inside-bairongs-bet-on-a-performance-based-ai-workforce",
+      "date": "8 Dec 2026",
+      "excerpt": "A conversation with HBS professor Tsedal Neeley about what happens when AI no longer assists human employees, but does the work itself.",
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
-      "date": "3 Dec 2026",
-      "excerpt": "A single 20-minute workout can trigger a surge of activity in brain networks involved in learning and memory. Using implanted electrodes, scientists directly observed exercise-induced bursts of brain waves traveling from the hippocampus to ",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "A tiny electronic device that learns like the brain could transform AI",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-      "date": "1 Dec 2026",
-      "excerpt": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and sy",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "TSMC Founder Morris Chang on Building a Company the World Depends On",
+      "link": "/podcast/2026/12/tsmc-founder-morris-chang-on-building-a-company-the-world-depends-on",
+      "date": "8 Dec 2026",
+      "excerpt": "A conversation with the legendary founder of the globe’s largest semiconductor maker about building a company that endures in a volatile world.",
       "image": ""
     },
     {
@@ -103,6 +121,15 @@
     {
       "source": "Harvard Business Review",
       "feedId": "hbr",
+      "title": "From Functional Expert to Strategic Thinker",
+      "link": "/2026/12/from-functional-expert-to-strategic-thinker",
+      "date": "8 Dec 2026",
+      "excerpt": "Practical exercises to get you and your team out of a siloed headspace.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
       "title": "Help Your Employees Reclaim Focus",
       "link": "/2026/12/help-your-employees-reclaim-focus",
       "date": "4 Dec 2026",
@@ -110,21 +137,12 @@
       "image": ""
     },
     {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "What Every Board Needs to Know About Quantum Computing",
-      "link": "/2026/12/what-every-board-needs-to-know-about-quantum-computing",
-      "date": "4 Dec 2026",
-      "excerpt": "And the decisions leaders can start making today.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Board Reviews Should Look Beyond the Boardroom",
-      "link": "/2026/12/board-reviews-should-look-beyond-the-boardroom",
-      "date": "3 Dec 2026",
-      "excerpt": "Why evaluations often fall short—and how to do better.",
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Saudi Arabia’s next AI frontier will be turning investment into impact",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/08/saudi-arabias-next-ai-frontier-will-be-turning-investment-into-impact/",
+      "date": "8 Dec 2026",
+      "excerpt": "Saudi Arabia is a regional leader in artificial intelligence. Its government has invested heavily in AI systems throughout critical sectors including energy, health, financial services and, of course, the Hajj pilgrimage. Bruno S. Sergi and",
       "image": ""
     },
     {
@@ -173,67 +191,58 @@
       "image": ""
     },
     {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "How does competition transform high-speed rail?",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/02/how-does-competition-transform-high-speed-rail/",
-      "date": "2 Dec 2026",
-      "excerpt": "Two train crashes in Spain this year have ignited debate about the wisdom of multiple operators running high-speed rail services. In looking at the cases for and against liberalisation Francesca Pagliara argues that the challenge is not sim",
-      "image": ""
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "date": "8 Dec 2026",
+      "excerpt": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+      "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+      "date": "8 Dec 2026",
+      "excerpt": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5daa/live/1c5c9e90-f2f4-11f1-9540-23dedee026a3.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+      "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+      "date": "8 Dec 2026",
+      "excerpt": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c48/live/e26e0880-f2f4-11f1-9563-dd8fe5256796.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "date": "8 Dec 2026",
+      "excerpt": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06a1/live/d9f7e470-f324-11f1-9357-3d4f07238939.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
       "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "date": "8 Dec 2026",
-      "excerpt": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
+      "excerpt": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "UK social media ban for under-16s to start on 26 May",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-      "date": "7 Dec 2026",
-      "excerpt": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "date": "7 Dec 2026",
-      "excerpt": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Moment French billionaire is slapped in the face as he arrives at court",
-      "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+      "title": "India to release bulk whisky held in trade tariff row",
+      "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
       "date": "8 Dec 2026",
-      "excerpt": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e99c/live/2f235bf0-f2a8-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "date": "7 Dec 2026",
-      "excerpt": "A combination of the two companies would have marked one of the largest mergers in history.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Warning ticket prices will rise if more budget airlines collapse",
-      "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "date": "7 Dec 2026",
-      "excerpt": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77df/live/530b81d0-f165-11f1-8477-69f8b8f099c0.jpg"
+      "excerpt": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg"
     }
   ]
 }
