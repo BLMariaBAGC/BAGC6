@@ -1,5 +1,5 @@
 {
-  "updated": "08 Dec 2026, 17:39 UTC",
+  "updated": "09 Dec 2026, 03:13 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -76,7 +76,25 @@
     {
       "source": "Harvard Business Review",
       "feedId": "hbr",
-      "title": "Inside Bairong’s Bet On A Performance-Based AI Workforce",
+      "title": "From Functional Expert to Strategic Thinker",
+      "link": "/2026/12/from-functional-expert-to-strategic-thinker",
+      "date": "8 Dec 2026",
+      "excerpt": "Practical exercises to get you and your team out of a siloed headspace.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "How Multinationals Can Compete with a New Generation of Companies in China",
+      "link": "/2026/12/how-multinationals-can-compete-with-a-new-generation-of-companies-in-china",
+      "date": "8 Dec 2026",
+      "excerpt": "Examples from consumer goods, beauty, and restaurants show how multinationals can compete by adopting three approaches.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Inside Bairong’s Bet on a Performance-Based AI Workforce",
       "link": "/podcast/2026/12/inside-bairongs-bet-on-a-performance-based-ai-workforce",
       "date": "8 Dec 2026",
       "excerpt": "A conversation with HBS professor Tsedal Neeley about what happens when AI no longer assists human employees, but does the work itself.",
@@ -107,33 +125,6 @@
       "link": "/2026/12/use-game-theory-to-anticipate-your-competitors-next-move",
       "date": "7 Dec 2026",
       "excerpt": "The method can help business leaders think several steps ahead and make smarter strategic decisions.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "The “Invisible Anxiety” Fueling Remote Employees’ Communication",
-      "link": "/2026/12/the-invisible-anxiety-fueling-remote-employees-communication",
-      "date": "7 Dec 2026",
-      "excerpt": "Leaders need to understand why their remote team members are often more responsive—and more exhausted.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "From Functional Expert to Strategic Thinker",
-      "link": "/2026/12/from-functional-expert-to-strategic-thinker",
-      "date": "8 Dec 2026",
-      "excerpt": "Practical exercises to get you and your team out of a siloed headspace.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Help Your Employees Reclaim Focus",
-      "link": "/2026/12/help-your-employees-reclaim-focus",
-      "date": "4 Dec 2026",
-      "excerpt": "New research quantifies how frequently workers shift between tasks—and the toll of this constant switching.",
       "image": ""
     },
     {
@@ -193,11 +184,29 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+      "date": "9 Dec 2026",
+      "excerpt": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ded3/live/f4782b60-f352-11f1-8968-a1a462b8c8fa.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
       "date": "8 Dec 2026",
       "excerpt": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "date": "9 Dec 2026",
+      "excerpt": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg"
     },
     {
       "source": "BBC Business",
@@ -220,29 +229,11 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "date": "8 Dec 2026",
-      "excerpt": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06a1/live/d9f7e470-f324-11f1-9357-3d4f07238939.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "date": "8 Dec 2026",
-      "excerpt": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "India to release bulk whisky held in trade tariff row",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-      "date": "8 Dec 2026",
-      "excerpt": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg"
+      "title": "A resurgence for the soap that grows on trees",
+      "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "date": "9 Dec 2026",
+      "excerpt": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg"
     }
   ]
 }
