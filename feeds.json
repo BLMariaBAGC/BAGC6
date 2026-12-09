@@ -1,6 +1,15 @@
 {
-  "updated": "09 Dec 2026, 03:13 UTC",
+  "updated": "09 Dec 2026, 17:37 UTC",
   "articles": [
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
+      "date": "8 Dec 2026",
+      "excerpt": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and bet",
+      "image": ""
+    },
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
@@ -65,12 +74,30 @@
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
-      "date": "3 Dec 2026",
-      "excerpt": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but a",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "How Digital Public Infrastructure Is Reshaping Emerging Markets",
+      "link": "/2026/12/how-digital-public-infrastructure-is-reshaping-emerging-markets",
+      "date": "9 Dec 2026",
+      "excerpt": "Government-provided digital systems are creating new customers, enabling new business models, and changing the basis of competition.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Is Your Sales Team Built for the AI Era?",
+      "link": "/2026/12/is-your-sales-team-built-for-the-ai-era",
+      "date": "9 Dec 2026",
+      "excerpt": "Four ways leaders can rethink hiring, onboarding, coaching, and retention.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "AI Is Making Risk Tolerance a Core Leadership Skill",
+      "link": "/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill",
+      "date": "9 Dec 2026",
+      "excerpt": "How to get comfortable making big bets.",
       "image": ""
     },
     {
@@ -110,21 +137,12 @@
       "image": ""
     },
     {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "What Made Warren Buffett a Trusted Leader",
-      "link": "/2026/12/what-made-warren-buffett-a-trusted-leader",
-      "date": "7 Dec 2026",
-      "excerpt": "His simple tennis metaphor provides a lasting lesson in how CEOs earn credibility through choices that rarely make headlines.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Use Game Theory to Anticipate Your Competitor’s Next Move",
-      "link": "/2026/12/use-game-theory-to-anticipate-your-competitors-next-move",
-      "date": "7 Dec 2026",
-      "excerpt": "The method can help business leaders think several steps ahead and make smarter strategic decisions.",
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Is Bitcoin, or gold, the path to a better money?",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/08/is-bitcoin-or-gold-the-path-to-a-better-money/",
+      "date": "8 Dec 2026",
+      "excerpt": "Ahead of a public event at LSE Lawrence H. White explains why Bitcoin has yet to become a commonly accepted medium of exchange. This autumn’s declines in the price of Bitcoin have been difficult for Bitcoin investors. They remind us that Bi",
       "image": ""
     },
     {
@@ -173,58 +191,49 @@
       "image": ""
     },
     {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "How is AI changing management consultancy?",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/02/how-is-ai-changing-management-consultancy/",
-      "date": "2 Dec 2026",
-      "excerpt": "Consultancies are often at the forefront of technological change. They both embrace new technologies in their own processes and are expected to be able to explain their value to clients. Responding to an event at LSE looking at how technolo",
-      "image": ""
-    },
-    {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+      "title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
       "date": "9 Dec 2026",
-      "excerpt": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ded3/live/f4782b60-f352-11f1-8968-a1a462b8c8fa.jpg"
+      "excerpt": "Other personal information including names and dates of birth have been compromised in the incident.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "date": "8 Dec 2026",
-      "excerpt": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png"
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "date": "9 Dec 2026",
+      "excerpt": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db56/live/bfd01190-f355-11f1-8968-a1a462b8c8fa.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "date": "9 Dec 2026",
+      "excerpt": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
       "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
       "date": "9 Dec 2026",
       "excerpt": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-      "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-      "date": "8 Dec 2026",
-      "excerpt": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5daa/live/1c5c9e90-f2f4-11f1-9540-23dedee026a3.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
-      "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-      "date": "8 Dec 2026",
-      "excerpt": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c48/live/e26e0880-f2f4-11f1-9563-dd8fe5256796.jpg"
+      "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+      "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+      "date": "9 Dec 2026",
+      "excerpt": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5e1/live/bb3cb970-f3e7-11f1-bdba-ebb1423ae681.jpg"
     },
     {
       "source": "BBC Business",
