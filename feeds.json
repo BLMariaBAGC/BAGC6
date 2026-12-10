@@ -1,5 +1,5 @@
 {
-  "updated": "09 Dec 2026, 17:37 UTC",
+  "updated": "10 Dec 2026, 07:20 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -139,6 +139,15 @@
     {
       "source": "LSE Business Review",
       "feedId": "lse",
+      "title": "India’s business empires were built on caste – so are its startups",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/09/indias-business-empires-were-built-on-caste-so-are-its-startups/",
+      "date": "9 Dec 2026",
+      "excerpt": "India’s celebrated business dynasties are presented as monuments to entrepreneurial vision. And its new generation of unicorn founders is celebrated as proof that a meritocratic startup culture has replaced the old family-firm model. Pardee",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
       "title": "Is Bitcoin, or gold, the path to a better money?",
       "link": "https://blogs.lse.ac.uk/businessreview/2026/12/08/is-bitcoin-or-gold-the-path-to-a-better-money/",
       "date": "8 Dec 2026",
@@ -182,67 +191,58 @@
       "image": ""
     },
     {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "To preserve expertise, firms must make time for work without AI",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/03/to-preserve-expertise-firms-must-make-time-for-work-without-ai/",
-      "date": "3 Dec 2026",
-      "excerpt": "Generative AI can lift measured output while expertise quietly erodes. One of the simplest safeguards is to have people do part of their work without AI and to check how well they do. Drawing on her research with colleagues on how skills ch",
-      "image": ""
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "date": "10 Dec 2026",
+      "excerpt": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "date": "9 Dec 2026",
+      "excerpt": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "date": "9 Dec 2026",
+      "excerpt": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
       "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
       "date": "9 Dec 2026",
-      "excerpt": "Other personal information including names and dates of birth have been compromised in the incident.",
+      "excerpt": "Other personal information including names and dates of birth was compromised in the incident.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-      "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
       "date": "9 Dec 2026",
-      "excerpt": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db56/live/bfd01190-f355-11f1-8968-a1a462b8c8fa.jpg"
+      "excerpt": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128c/live/34719bb0-f3ef-11f1-b8ff-c92a45682c89.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-      "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "date": "9 Dec 2026",
-      "excerpt": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "date": "9 Dec 2026",
-      "excerpt": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
-      "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
-      "date": "9 Dec 2026",
-      "excerpt": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5e1/live/bb3cb970-f3e7-11f1-bdba-ebb1423ae681.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "A resurgence for the soap that grows on trees",
-      "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "date": "9 Dec 2026",
-      "excerpt": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg"
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "date": "10 Dec 2026",
+      "excerpt": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f60/live/8a4c1b50-f2d7-11f1-99a1-253766e7ad8b.jpg"
     }
   ]
 }
