@@ -1,6 +1,24 @@
 {
-  "updated": "11 Dec 2026, 01:04 UTC",
+  "updated": "11 Dec 2026, 17:37 UTC",
   "articles": [
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Cannabis may be ruining your sleep without you even realizing it",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+      "date": "11 Dec 2026",
+      "excerpt": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+      "date": "11 Dec 2026",
+      "excerpt": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originalit",
+      "image": ""
+    },
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
@@ -8,6 +26,33 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
       "date": "10 Dec 2026",
       "excerpt": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled wi",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
+      "date": "10 Dec 2026",
+      "excerpt": "Preparing a home-cooked meal at least once a week was linked to a roughly 25% lower risk of dementia, with the reduction reaching 67% among older adults with limited cooking skills. The findings suggest that the everyday mental and physical",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm",
+      "date": "10 Dec 2026",
+      "excerpt": "Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The findings overturn a longstanding hypothesis and",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "A simple pill could dramatically improve recovery after a stroke",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209060232.htm",
+      "date": "11 Dec 2026",
+      "excerpt": "A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, co",
       "image": ""
     },
     {
@@ -29,48 +74,21 @@
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Tiny magnets implanted in muscles could make prosthetic hands feel real",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005152.htm",
-      "date": "9 Dec 2026",
-      "excerpt": "Scientists have uncovered a surprising way the brain processes movement, revealing that it interprets muscle sensations as coordinated patterns rather than isolated signals. The discovery could help create prosthetic limbs that feel and mov",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Which Risks Deserve Your Attention?",
+      "link": "/2026/12/which-risks-deserve-your-attention",
+      "date": "11 Dec 2026",
+      "excerpt": "Too often companies shift their attention to uncertainties they can’t do much about, at the expense of core risk-management concerns.",
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
-      "date": "8 Dec 2026",
-      "excerpt": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and bet",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "People with dementia who carry extra weight may live longer",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080925.htm",
-      "date": "8 Dec 2026",
-      "excerpt": "People who are overweight or obese when diagnosed with dementia may live longer than those of normal weight, with researchers finding up to a 27% lower risk of death. Extra energy reserves and muscle mass could help explain this surprising ",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
-      "date": "8 Dec 2026",
-      "excerpt": "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment. By manipulating key molecular switches, researchers were able to make these aggressive cancer cells less dangerou",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Your brain has a hidden filter that helps decide which memories to keep",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
-      "date": "8 Dec 2026",
-      "excerpt": "Scientists have discovered that the amygdala acts as a powerful memory filter, helping the brain decide which experiences to preserve and which to forget. The breakthrough challenges long-standing assumptions about how memories form and rev",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Use “Forensic Referencing” to Hire the Right Leader",
+      "link": "/2026/12/use-forensic-referencing-to-hire-the-right-leader",
+      "date": "11 Dec 2026",
+      "excerpt": "As AI makes soft skills both more important and more difficult to judge, this technique can help you assess how executives will actually lead under pressure.",
       "image": ""
     },
     {
@@ -116,15 +134,6 @@
       "link": "/2026/12/is-your-sales-team-built-for-the-ai-era",
       "date": "9 Dec 2026",
       "excerpt": "Four ways leaders can rethink hiring, onboarding, coaching, and retention.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "AI Is Making Risk Tolerance a Core Leadership Skill",
-      "link": "/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill",
-      "date": "9 Dec 2026",
-      "excerpt": "How to get comfortable making big bets.",
       "image": ""
     },
     {
@@ -184,47 +193,47 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
+      "title": "UK economy stalls in October but overall growth robust",
+      "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "date": "11 Dec 2026",
+      "excerpt": "The economy failed to grow in October, which was weaker than analysts had expected.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
       "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
       "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
       "date": "11 Dec 2026",
       "excerpt": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9598/live/bd17bb50-f4f5-11f1-8ada-9d5f32ac7284.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/082c/live/c0151830-f576-11f1-a177-cdd300155b36.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Should you always go to work socials?",
-      "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
       "date": "11 Dec 2026",
-      "excerpt": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4e3/live/16008720-f4b4-11f1-adce-d13ac0b54061.jpg"
+      "excerpt": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
       "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "date": "10 Dec 2026",
+      "date": "11 Dec 2026",
       "excerpt": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-      "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
-      "date": "10 Dec 2026",
-      "excerpt": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Royal Mail six-day delivery duty may need to change, regulator says",
-      "link": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
-      "date": "10 Dec 2026",
-      "excerpt": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d20/live/762d4380-f48d-11f1-95e4-7551c3b45a6e.jpg"
+      "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
+      "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "date": "11 Dec 2026",
+      "excerpt": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4e3/live/16008720-f4b4-11f1-adce-d13ac0b54061.jpg"
     },
     {
       "source": "BBC Business",
