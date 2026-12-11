@@ -1,6 +1,42 @@
 {
-  "updated": "10 Dec 2026, 07:20 UTC",
+  "updated": "11 Dec 2026, 01:04 UTC",
   "articles": [
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+      "date": "10 Dec 2026",
+      "excerpt": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled wi",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Scientists link popular childhood foods to anxiety, aggression, and hyperactivity",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005155.htm",
+      "date": "10 Dec 2026",
+      "excerpt": "Children who consume more ultra-processed foods at age three are more likely to experience anxiety, aggression, hyperactivity, and other behavioral difficulties by age five. Researchers found that even modest dietary shifts toward whole foo",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "The secret to better brain stimulation may be all in the timing",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005153.htm",
+      "date": "10 Dec 2026",
+      "excerpt": "Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation. Timing stimulation to specific brain activity patterns could make treatments significantly more consistent",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Tiny magnets implanted in muscles could make prosthetic hands feel real",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261208005152.htm",
+      "date": "9 Dec 2026",
+      "excerpt": "Scientists have uncovered a surprising way the brain processes movement, revealing that it interprets muscle sensations as coordinated patterns rather than isolated signals. The discovery could help create prosthetic limbs that feel and mov",
+      "image": ""
+    },
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
@@ -38,39 +74,30 @@
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Scientists uncover a hidden link between breathing, brainwaves, and memory",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
-      "date": "4 Dec 2026",
-      "excerpt": "Scientists have discovered that the brain closely tracks the unique shape of every breath, with subtle changes in breathing reflected in brainwaves associated with memory, emotion, and thinking. The findings reveal a previously underappreci",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Why Aren’t Activist Investors Targeting Nvidia?",
+      "link": "/2026/12/why-arent-activist-investors-targeting-nvidia",
+      "date": "10 Dec 2026",
+      "excerpt": "Lessons for boards on when activist investors choose to apply pressure—and when they don’t.",
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "600 years of collective happiness research points to one surprisingly simple secret",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
-      "date": "30 Nov 2026",
-      "excerpt": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "4 Mistakes to Avoid When Launching a Breakthrough Product",
+      "link": "/2026/12/4-mistakes-to-avoid-when-launching-a-breakthrough-product",
+      "date": "10 Dec 2026",
+      "excerpt": "First, don’t confuse early adopters with the broader market.",
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
-      "date": "5 Dec 2026",
-      "excerpt": "A short workout may be just as effective as a 90-minute nap at protecting memory after a sleepless night. Researchers found that both strategies improved memory performance by about 22%, despite working in remarkably different ways in the b",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Low vitamin D levels may be costing you sleep every night",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
-      "date": "2 Dec 2026",
-      "excerpt": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of n",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
+      "link": "/podcast/2026/12/innovation-summit-2026-ideos-mike-peng-on-how-to-lead-innovation",
+      "date": "10 Dec 2026",
+      "excerpt": "A conversation with the leader of a global design consultancy on how to empower experimentation and create the conditions for success.",
       "image": ""
     },
     {
@@ -98,42 +125,6 @@
       "link": "/2026/12/ai-is-making-risk-tolerance-a-core-leadership-skill",
       "date": "9 Dec 2026",
       "excerpt": "How to get comfortable making big bets.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "From Functional Expert to Strategic Thinker",
-      "link": "/2026/12/from-functional-expert-to-strategic-thinker",
-      "date": "8 Dec 2026",
-      "excerpt": "Practical exercises to get you and your team out of a siloed headspace.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "How Multinationals Can Compete with a New Generation of Companies in China",
-      "link": "/2026/12/how-multinationals-can-compete-with-a-new-generation-of-companies-in-china",
-      "date": "8 Dec 2026",
-      "excerpt": "Examples from consumer goods, beauty, and restaurants show how multinationals can compete by adopting three approaches.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Inside Bairong’s Bet on a Performance-Based AI Workforce",
-      "link": "/podcast/2026/12/inside-bairongs-bet-on-a-performance-based-ai-workforce",
-      "date": "8 Dec 2026",
-      "excerpt": "A conversation with HBS professor Tsedal Neeley about what happens when AI no longer assists human employees, but does the work itself.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "TSMC Founder Morris Chang on Building a Company the World Depends On",
-      "link": "/podcast/2026/12/tsmc-founder-morris-chang-on-building-a-company-the-world-depends-on",
-      "date": "8 Dec 2026",
-      "excerpt": "A conversation with the legendary founder of the globe’s largest semiconductor maker about building a company that endures in a volatile world.",
       "image": ""
     },
     {
@@ -193,56 +184,56 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "date": "11 Dec 2026",
+      "excerpt": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9598/live/bd17bb50-f4f5-11f1-8ada-9d5f32ac7284.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Should you always go to work socials?",
+      "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "date": "11 Dec 2026",
+      "excerpt": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4e3/live/16008720-f4b4-11f1-adce-d13ac0b54061.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
       "date": "10 Dec 2026",
-      "excerpt": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg"
+      "excerpt": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "date": "9 Dec 2026",
-      "excerpt": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-      "date": "9 Dec 2026",
-      "excerpt": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "date": "9 Dec 2026",
-      "excerpt": "Other personal information including names and dates of birth was compromised in the incident.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "date": "9 Dec 2026",
-      "excerpt": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128c/live/34719bb0-f3ef-11f1-b8ff-c92a45682c89.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-      "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
       "date": "10 Dec 2026",
-      "excerpt": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f60/live/8a4c1b50-f2d7-11f1-99a1-253766e7ad8b.jpg"
+      "excerpt": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Royal Mail six-day delivery duty may need to change, regulator says",
+      "link": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
+      "date": "10 Dec 2026",
+      "excerpt": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d20/live/762d4380-f48d-11f1-95e4-7551c3b45a6e.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Why packaging is becoming collectable",
+      "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "date": "11 Dec 2026",
+      "excerpt": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a81c/live/84c90310-c234-11f1-bc2e-018d645d8d21.jpg"
     }
   ]
 }
