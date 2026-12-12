@@ -1,5 +1,5 @@
 {
-  "updated": "11 Dec 2026, 17:37 UTC",
+  "updated": "12 Dec 2026, 09:09 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -137,58 +137,22 @@
       "image": ""
     },
     {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "India’s business empires were built on caste – so are its startups",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/09/indias-business-empires-were-built-on-caste-so-are-its-startups/",
-      "date": "9 Dec 2026",
-      "excerpt": "India’s celebrated business dynasties are presented as monuments to entrepreneurial vision. And its new generation of unicorn founders is celebrated as proof that a meritocratic startup culture has replaced the old family-firm model. Pardee",
-      "image": ""
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "date": "12 Dec 2026",
+      "excerpt": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"
     },
     {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Is Bitcoin, or gold, the path to a better money?",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/08/is-bitcoin-or-gold-the-path-to-a-better-money/",
-      "date": "8 Dec 2026",
-      "excerpt": "Ahead of a public event at LSE Lawrence H. White explains why Bitcoin has yet to become a commonly accepted medium of exchange. This autumn’s declines in the price of Bitcoin have been difficult for Bitcoin investors. They remind us that Bi",
-      "image": ""
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Saudi Arabia’s next AI frontier will be turning investment into impact",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/08/saudi-arabias-next-ai-frontier-will-be-turning-investment-into-impact/",
-      "date": "8 Dec 2026",
-      "excerpt": "Saudi Arabia is a regional leader in artificial intelligence. Its government has invested heavily in AI systems throughout critical sectors including energy, health, financial services and, of course, the Hajj pilgrimage. Bruno S. Sergi and",
-      "image": ""
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Will AI undo Brazil’s progress on racial equality in the workplace?",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/07/will-ai-undo-brazils-progress-on-racial-equality-in-the-workplace/",
-      "date": "7 Dec 2026",
-      "excerpt": "As AI screening becomes more common on Brazilian recruitment platforms, Marvin Starominski-Uehara argues that technology is putting decades of affirmative action at risk. AI screening can filter out the very candidates quotas protect. And a",
-      "image": ""
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "How venture capital keeps AI a man’s world",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/04/how-venture-capital-keeps-ai-a-mans-world/",
-      "date": "4 Dec 2026",
-      "excerpt": "Tech bros have colonised the AI landscape, both as investors and the startups they fund. The result, Judy Wajcman argues, is a world designed by and for men. Earlier this year audiences flocked to see You Can See Everything a documentary ab",
-      "image": ""
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "AI and the future of work – why human rights shouldn’t be an afterthought",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/04/considering-human-rights-in-ai-and-the-future-of-work/",
-      "date": "4 Dec 2026",
-      "excerpt": "The future of work is not determined by technology alone. It is being shaped by the policy choices being made today. Peggy Hicks of UN Human Rights argues that human rights principles, frameworks and legislation give us a practical framewor",
-      "image": ""
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "date": "11 Dec 2026",
+      "excerpt": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg"
     },
     {
       "source": "BBC Business",
@@ -207,24 +171,6 @@
       "date": "11 Dec 2026",
       "excerpt": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/082c/live/c0151830-f576-11f1-a177-cdd300155b36.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "date": "11 Dec 2026",
-      "excerpt": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "date": "11 Dec 2026",
-      "excerpt": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg"
     },
     {
       "source": "BBC Business",
