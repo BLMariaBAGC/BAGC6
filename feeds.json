@@ -1,5 +1,5 @@
 {
-  "updated": "16 Dec 2026, 01:54 UTC",
+  "updated": "16 Dec 2026, 13:10 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -40,6 +40,15 @@
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
+      "title": "Scientists discover the brain’s secret weapon against cancer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+      "date": "15 Dec 2026",
+      "excerpt": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural c",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
       "title": "Scientists uncover a surprising reason why some children struggle with math",
       "link": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
       "date": "13 Dec 2026",
@@ -62,15 +71,6 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
       "date": "11 Dec 2026",
       "excerpt": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originalit",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
-      "date": "10 Dec 2026",
-      "excerpt": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled wi",
       "image": ""
     },
     {
@@ -193,47 +193,47 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Tesco plans grocery deliveries by drone",
-      "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
       "date": "16 Dec 2026",
-      "excerpt": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg"
+      "excerpt": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-      "date": "15 Dec 2026",
-      "excerpt": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34d/live/0fdb5ba0-f88c-11f1-8c6e-a14b8e065084.jpg"
+      "title": "What is happening to UK prices?",
+      "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "date": "16 Dec 2026",
+      "excerpt": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-      "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "date": "15 Dec 2026",
-      "excerpt": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cae/live/6bd2b9d0-f8b4-11f1-a177-cdd300155b36.jpg"
+      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "date": "16 Dec 2026",
+      "excerpt": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-      "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-      "date": "15 Dec 2026",
-      "excerpt": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5d0/live/07b2a940-f7d5-11f1-b390-bfacab8ed0b3.jpg"
+      "title": "Government to propose £150 fee on all households to fund BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "date": "16 Dec 2026",
+      "excerpt": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-      "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-      "date": "15 Dec 2026",
-      "excerpt": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2835/live/d29c48c0-f891-11f1-a177-cdd300155b36.png"
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "date": "16 Dec 2026",
+      "excerpt": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg"
     },
     {
       "source": "BBC Business",
