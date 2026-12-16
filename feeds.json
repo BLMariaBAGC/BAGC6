@@ -1,5 +1,5 @@
 {
-  "updated": "16 Dec 2026, 13:10 UTC",
+  "updated": "16 Dec 2026, 22:01 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -76,6 +76,33 @@
     {
       "source": "Harvard Business Review",
       "feedId": "hbr",
+      "title": "Research: Feedback Can Backfire When It’s Too Specific",
+      "link": "/2026/12/research-feedback-can-backfire-when-its-too-specific",
+      "date": "16 Dec 2026",
+      "excerpt": "A study of 1,718 white-collar workers found that being too detailed about employees’ weaknesses can hinder their development. Here’s what to do instead.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized.",
+      "link": "/2026/12/companies-cant-just-adopt-ai-they-need-to-rethink-how-theyre-organized",
+      "date": "16 Dec 2026",
+      "excerpt": "Apple, Haier, and Bayer offer three different models.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "The Comments on Your Social Media Ads Are Costing You Money",
+      "link": "/2026/12/the-comments-on-your-social-media-ads-are-costing-you-money",
+      "date": "16 Dec 2026",
+      "excerpt": "Treat comment moderation as part of paid media performance.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
       "title": "How “Identity Intelligence” Can Solve a Perennial Data Problem",
       "link": "/2026/12/how-identity-intelligence-can-solve-a-perennial-data-problem",
       "date": "15 Dec 2026",
@@ -107,33 +134,6 @@
       "link": "/podcast/2026/12/how-chatbots-can-build-brand-loyalty-or-break-it",
       "date": "15 Dec 2026",
       "excerpt": "A conversation with Harvard Business School’s Julian De Freitas about how companies can build better AI companions for customers.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Is Fear Undermining Your AI Transformation?",
-      "link": "/2026/12/is-fear-undermining-your-ai-transformation",
-      "date": "14 Dec 2026",
-      "excerpt": "An HBR Executive Live conversation with HBS professor Amy C. Edmondson.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "When AI Is (and Isn’t) the Right Tool for Understanding Employee Feedback",
-      "link": "/2026/12/when-ai-is-and-isnt-the-right-tool-for-understanding-employee-feedback",
-      "date": "14 Dec 2026",
-      "excerpt": "Asking AI to summarize employee concerns sets HR leaders up to misinterpret important data.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "How CEOs Can Tell They’re Losing the Board’s Confidence",
-      "link": "/2026/12/how-ceos-can-tell-theyre-losing-the-boards-confidence",
-      "date": "14 Dec 2026",
-      "excerpt": "Boards rarely turn against a leader overnight. Understanding how directors&#8217; confidence erodes can help leaders recognize the warning signs.",
       "image": ""
     },
     {
@@ -211,29 +211,29 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-      "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
       "date": "16 Dec 2026",
-      "excerpt": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg"
+      "excerpt": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Government to propose £150 fee on all households to fund BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
       "date": "16 Dec 2026",
-      "excerpt": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/417a/live/64f87ec0-f921-11f1-82c0-4df17a7fd7e0.jpg"
+      "excerpt": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "title": "New BBC licence fee plan for every household set out by culture secretary",
+      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
       "date": "16 Dec 2026",
-      "excerpt": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg"
+      "excerpt": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png"
     },
     {
       "source": "BBC Business",
