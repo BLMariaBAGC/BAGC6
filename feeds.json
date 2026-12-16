@@ -1,6 +1,15 @@
 {
-  "updated": "15 Dec 2026, 04:28 UTC",
+  "updated": "16 Dec 2026, 01:54 UTC",
   "articles": [
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+      "date": "15 Dec 2026",
+      "excerpt": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the a",
+      "image": ""
+    },
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
@@ -65,12 +74,39 @@
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "This simple weekly habit is linked to up to 67% lower dementia risk",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
-      "date": "10 Dec 2026",
-      "excerpt": "Preparing a home-cooked meal at least once a week was linked to a roughly 25% lower risk of dementia, with the reduction reaching 67% among older adults with limited cooking skills. The findings suggest that the everyday mental and physical",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "How “Identity Intelligence” Can Solve a Perennial Data Problem",
+      "link": "/2026/12/how-identity-intelligence-can-solve-a-perennial-data-problem",
+      "date": "15 Dec 2026",
+      "excerpt": "Is John Smith the same person as J.E. Smith? Here’s how to build a system that can find out.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Buried in “Time Confetti”",
+      "link": "/2026/12/buried-in-time-confetti",
+      "date": "15 Dec 2026",
+      "excerpt": "New research shows that workers switch between apps an average of 940 times a day.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Grieving a Career You No Longer Have",
+      "link": "/2026/12/grieving-a-career-you-no-longer-have",
+      "date": "15 Dec 2026",
+      "excerpt": "Seven questions to help you make sense of the past and figure out what’s next.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "How Chatbots Can Build Brand Loyalty—or Break It",
+      "link": "/podcast/2026/12/how-chatbots-can-build-brand-loyalty-or-break-it",
+      "date": "15 Dec 2026",
+      "excerpt": "A conversation with Harvard Business School’s Julian De Freitas about how companies can build better AI companions for customers.",
       "image": ""
     },
     {
@@ -101,76 +137,103 @@
       "image": ""
     },
     {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Which Risks Deserve Your Attention?",
-      "link": "/2026/12/which-risks-deserve-your-attention",
-      "date": "11 Dec 2026",
-      "excerpt": "Too often companies shift their attention to uncertainties they can’t do much about, at the expense of core risk-management concerns.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Use “Forensic Referencing” to Hire the Right Leader",
-      "link": "/2026/12/use-forensic-referencing-to-hire-the-right-leader",
-      "date": "11 Dec 2026",
-      "excerpt": "As AI makes soft skills both more important and more difficult to judge, this technique can help you assess how executives will actually lead under pressure.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Why Aren’t Activist Investors Targeting Nvidia?",
-      "link": "/2026/12/why-arent-activist-investors-targeting-nvidia",
-      "date": "10 Dec 2026",
-      "excerpt": "Lessons for boards on when activist investors choose to apply pressure—and when they don’t.",
-      "image": ""
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "US signs trade deals with Vietnam and India at G20",
-      "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Nature-risk reporting has a data problem – can AI solve it?",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/15/nature-risk-reporting-has-a-data-problem-can-ai-solve-it/",
       "date": "15 Dec 2026",
-      "excerpt": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg"
+      "excerpt": "Companies and investors are increasingly expected to report on their exposure to nature risks. But the data to do so rarely fit together. Drawing on interviews with companies, investors, standard-setters and data experts, Lorenzo Pirozzi ar",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Europe is about to agree a digital currency – citizens will have almost no way to say no",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/14/europe-is-about-to-agree-a-digital-currency-citizens-will-have-almost-no-way-to-say-no/",
+      "date": "14 Dec 2026",
+      "excerpt": "Once the digital euro is written into law, there will be very few ways to challenge it. That should concern us, argues Jorge Vila Lozano, whatever we think of the currency itself. A provisional deal gives Parliament no formal role in settin",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Emerging economies are hedging against trade fragmentation",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/14/emerging-economies-are-hedging-against-trade-fragmentation/",
+      "date": "14 Dec 2026",
+      "excerpt": "Few emerging economies are retaliating against Donald Trump’s tariffs. Most are hedging through leverage, diversification and regional integration. As a fractious G20 meets in Miami, Elitsa Garnizova, Aamer Uddin and Teodoro Crisólogo Gránd",
+      "image": "https://blogsmedia.lse.ac.uk/blogs.dir/99/files/2026/12/Figure-1.jpg"
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Your most productive employee may be your most anxious",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/11/your-most-productive-employee-may-be-your-most-anxious/",
+      "date": "11 Dec 2026",
+      "excerpt": "Employers who are worried about falling output ask employees to be open about their mental health. But Grace Lordan&#8216;s interviews with professionals living with anxiety and depression show that many respond by working harder, not less,",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "India’s business empires were built on caste – so are its startups",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/09/indias-business-empires-were-built-on-caste-so-are-its-startups/",
+      "date": "9 Dec 2026",
+      "excerpt": "India’s celebrated business dynasties are presented as monuments to entrepreneurial vision. And its new generation of unicorn founders is celebrated as proof that a meritocratic startup culture has replaced the old family-firm model. Pardee",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Is Bitcoin, or gold, the path to a better money?",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/08/is-bitcoin-or-gold-the-path-to-a-better-money/",
+      "date": "8 Dec 2026",
+      "excerpt": "Ahead of a public event at LSE Lawrence H. White explains why Bitcoin has yet to become a commonly accepted medium of exchange. This autumn’s declines in the price of Bitcoin have been difficult for Bitcoin investors. They remind us that Bi",
+      "image": ""
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-      "date": "14 Dec 2026",
-      "excerpt": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg"
+      "title": "Tesco plans grocery deliveries by drone",
+      "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "date": "16 Dec 2026",
+      "excerpt": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-      "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-      "date": "14 Dec 2026",
-      "excerpt": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg"
+      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+      "date": "15 Dec 2026",
+      "excerpt": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34d/live/0fdb5ba0-f88c-11f1-8c6e-a14b8e065084.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "date": "14 Dec 2026",
-      "excerpt": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg"
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "date": "15 Dec 2026",
+      "excerpt": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cae/live/6bd2b9d0-f8b4-11f1-a177-cdd300155b36.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Trade wars, real wars and the economics of the G20",
-      "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-      "date": "14 Dec 2026",
-      "excerpt": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84d4/live/231a55b0-f7d1-11f1-a11e-7d1d67700488.jpg"
+      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+      "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+      "date": "15 Dec 2026",
+      "excerpt": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5d0/live/07b2a940-f7d5-11f1-b390-bfacab8ed0b3.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+      "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "date": "15 Dec 2026",
+      "excerpt": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2835/live/d29c48c0-f891-11f1-a177-cdd300155b36.png"
     },
     {
       "source": "BBC Business",
