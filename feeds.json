@@ -1,5 +1,5 @@
 {
-  "updated": "17 Dec 2026, 12:22 UTC",
+  "updated": "17 Dec 2026, 18:49 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -76,6 +76,42 @@
     {
       "source": "Harvard Business Review",
       "feedId": "hbr",
+      "title": "How Large Companies Can Reinvigorate Growth and Value Creation",
+      "link": "/2026/12/how-large-companies-can-reinvigorate-growth-and-value-creation",
+      "date": "17 Dec 2026",
+      "excerpt": "A study of “corporate vitality” identifies 15 markers—and the management practices—that are the biggest drivers of performance.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Nvidia’s Governance Crisis Is a Warning for Boards",
+      "link": "/2026/12/nvidias-governance-crisis-is-a-warning-for-boards",
+      "date": "17 Dec 2026",
+      "excerpt": "Are you sure that your board would have done anything differently?",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "AI Is Rewriting the Economics of Fraud",
+      "link": "/2026/12/ai-is-rewriting-the-economics-of-fraud",
+      "date": "17 Dec 2026",
+      "excerpt": "What leaders need to know about how fraud is changing and how they can protect their organizations.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Innovation Summit 2026: Lumen Technologies’ Kate Johnson on Reinventing Infrastructure for the AI Era",
+      "link": "/podcast/2026/12/innovation-summit-2026-lumen-technologies-kate-johnson-on-reinventing-infrastructure-for-the-ai-era",
+      "date": "17 Dec 2026",
+      "excerpt": "A conversation with the global communications services CEO about accelerating transformation by putting people first.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
       "title": "Research: Feedback Can Backfire When It’s Too Specific",
       "link": "/2026/12/research-feedback-can-backfire-when-its-too-specific",
       "date": "16 Dec 2026",
@@ -110,85 +146,13 @@
       "image": ""
     },
     {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Buried in “Time Confetti”",
-      "link": "/2026/12/buried-in-time-confetti",
-      "date": "15 Dec 2026",
-      "excerpt": "New research shows that workers switch between apps an average of 940 times a day.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Grieving a Career You No Longer Have",
-      "link": "/2026/12/grieving-a-career-you-no-longer-have",
-      "date": "15 Dec 2026",
-      "excerpt": "Seven questions to help you make sense of the past and figure out what’s next.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "How Chatbots Can Build Brand Loyalty—or Break It",
-      "link": "/podcast/2026/12/how-chatbots-can-build-brand-loyalty-or-break-it",
-      "date": "15 Dec 2026",
-      "excerpt": "A conversation with Harvard Business School’s Julian De Freitas about how companies can build better AI companions for customers.",
-      "image": ""
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Nature-risk reporting has a data problem – can AI solve it?",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/15/nature-risk-reporting-has-a-data-problem-can-ai-solve-it/",
-      "date": "15 Dec 2026",
-      "excerpt": "Companies and investors are increasingly expected to report on their exposure to nature risks. But the data to do so rarely fit together. Drawing on interviews with companies, investors, standard-setters and data experts, Lorenzo Pirozzi ar",
-      "image": ""
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Europe is about to agree a digital currency – citizens will have almost no way to say no",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/14/europe-is-about-to-agree-a-digital-currency-citizens-will-have-almost-no-way-to-say-no/",
-      "date": "14 Dec 2026",
-      "excerpt": "Once the digital euro is written into law, there will be very few ways to challenge it. That should concern us, argues Jorge Vila Lozano, whatever we think of the currency itself. A provisional deal gives Parliament no formal role in settin",
-      "image": ""
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Emerging economies are hedging against trade fragmentation",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/14/emerging-economies-are-hedging-against-trade-fragmentation/",
-      "date": "14 Dec 2026",
-      "excerpt": "Few emerging economies are retaliating against Donald Trump’s tariffs. Most are hedging through leverage, diversification and regional integration. As a fractious G20 meets in Miami, Elitsa Garnizova, Aamer Uddin and Teodoro Crisólogo Gránd",
-      "image": "https://blogsmedia.lse.ac.uk/blogs.dir/99/files/2026/12/Figure-1.jpg"
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Your most productive employee may be your most anxious",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/11/your-most-productive-employee-may-be-your-most-anxious/",
-      "date": "11 Dec 2026",
-      "excerpt": "Employers who are worried about falling output ask employees to be open about their mental health. But Grace Lordan&#8216;s interviews with professionals living with anxiety and depression show that many respond by working harder, not less,",
-      "image": ""
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "India’s business empires were built on caste – so are its startups",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/09/indias-business-empires-were-built-on-caste-so-are-its-startups/",
-      "date": "9 Dec 2026",
-      "excerpt": "India’s celebrated business dynasties are presented as monuments to entrepreneurial vision. And its new generation of unicorn founders is celebrated as proof that a meritocratic startup culture has replaced the old family-firm model. Pardee",
-      "image": ""
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Is Bitcoin, or gold, the path to a better money?",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/08/is-bitcoin-or-gold-the-path-to-a-better-money/",
-      "date": "8 Dec 2026",
-      "excerpt": "Ahead of a public event at LSE Lawrence H. White explains why Bitcoin has yet to become a commonly accepted medium of exchange. This autumn’s declines in the price of Bitcoin have been difficult for Bitcoin investors. They remind us that Bi",
-      "image": ""
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "date": "17 Dec 2026",
+      "excerpt": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "source": "BBC Business",
@@ -197,16 +161,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
       "date": "17 Dec 2026",
       "excerpt": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f98/live/4e341790-f7a4-11f1-8195-9b194497d3ab.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "date": "17 Dec 2026",
-      "excerpt": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg"
     },
     {
       "source": "BBC Business",
@@ -220,20 +175,11 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "date": "17 Dec 2026",
-      "excerpt": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/398e/live/5d55ed60-fa0c-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
       "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
       "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
       "date": "17 Dec 2026",
       "excerpt": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "source": "BBC Business",
@@ -243,6 +189,15 @@
       "date": "17 Dec 2026",
       "excerpt": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfe8/live/54e10600-3e38-11f1-929e-dd2b5d4dae7a.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+      "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+      "date": "17 Dec 2026",
+      "excerpt": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg"
     }
   ]
 }
