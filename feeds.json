@@ -1,5 +1,5 @@
 {
-  "updated": "17 Dec 2026, 18:49 UTC",
+  "updated": "17 Dec 2026, 23:20 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -146,6 +146,60 @@
       "image": ""
     },
     {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "What a study of 80,000 Russian firms reveals about power, complexity and leadership change under authoritarian rule",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/17/what-a-study-of-80000-russian-firms-reveals-about-power-complexity-and-leadership-change-under-authoritarian-rule/",
+      "date": "17 Dec 2026",
+      "excerpt": "Under Vladimir Putin’s authoritarian rule, corporate leadership in Russia depends heavily on personal political connections. Anna Grosman and Tomasz Mickiewicz show that change of CEO can significantly undermine firm growth, particularly in",
+      "image": "https://blogsmedia.lse.ac.uk/blogs.dir/99/files/2026/12/Figure-1-1-1024x634.jpg"
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Nature-risk reporting has a data problem – can AI solve it?",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/15/nature-risk-reporting-has-a-data-problem-can-ai-solve-it/",
+      "date": "15 Dec 2026",
+      "excerpt": "Companies and investors are increasingly expected to report on their exposure to nature risks. But the data to do so rarely fit together. Drawing on interviews with companies, investors, standard-setters and data experts, Lorenzo Pirozzi ar",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Europe is about to agree a digital currency – citizens will have almost no way to say no",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/14/europe-is-about-to-agree-a-digital-currency-citizens-will-have-almost-no-way-to-say-no/",
+      "date": "14 Dec 2026",
+      "excerpt": "Once the digital euro is written into law, there will be very few ways to challenge it. That should concern us, argues Jorge Vila Lozano, whatever we think of the currency itself. A provisional deal gives Parliament no formal role in settin",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Emerging economies are hedging against trade fragmentation",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/14/emerging-economies-are-hedging-against-trade-fragmentation/",
+      "date": "14 Dec 2026",
+      "excerpt": "Few emerging economies are retaliating against Donald Trump’s tariffs. Most are hedging through leverage, diversification and regional integration. As a fractious G20 meets in Miami, Elitsa Garnizova, Aamer Uddin and Teodoro Crisólogo Gránd",
+      "image": "https://blogsmedia.lse.ac.uk/blogs.dir/99/files/2026/12/Figure-1.jpg"
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Your most productive employee may be your most anxious",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/11/your-most-productive-employee-may-be-your-most-anxious/",
+      "date": "11 Dec 2026",
+      "excerpt": "Employers who are worried about falling output ask employees to be open about their mental health. But Grace Lordan&#8216;s interviews with professionals living with anxiety and depression show that many respond by working harder, not less,",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "India’s business empires were built on caste – so are its startups",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/09/indias-business-empires-were-built-on-caste-so-are-its-startups/",
+      "date": "9 Dec 2026",
+      "excerpt": "India’s celebrated business dynasties are presented as monuments to entrepreneurial vision. And its new generation of unicorn founders is celebrated as proof that a meritocratic startup culture has replaced the old family-firm model. Pardee",
+      "image": ""
+    },
+    {
       "source": "BBC Business",
       "feedId": "bbc",
       "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
@@ -157,11 +211,29 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "date": "17 Dec 2026",
+      "excerpt": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
       "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
       "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
       "date": "17 Dec 2026",
       "excerpt": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "date": "17 Dec 2026",
+      "excerpt": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
     },
     {
       "source": "BBC Business",
@@ -180,24 +252,6 @@
       "date": "17 Dec 2026",
       "excerpt": "The social media platform said it strongly disagreed with the decision and would be appealing.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-      "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-      "date": "17 Dec 2026",
-      "excerpt": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfe8/live/54e10600-3e38-11f1-929e-dd2b5d4dae7a.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-      "date": "17 Dec 2026",
-      "excerpt": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg"
     }
   ]
 }
