@@ -1,5 +1,5 @@
 {
-  "updated": "16 Dec 2026, 22:01 UTC",
+  "updated": "17 Dec 2026, 04:40 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -193,27 +193,45 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "date": "16 Dec 2026",
-      "excerpt": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg"
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "date": "17 Dec 2026",
+      "excerpt": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48d9/live/09b95f80-f966-11f1-aa4a-73337801dd7a.jpg"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "What is happening to UK prices?",
-      "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
       "date": "16 Dec 2026",
-      "excerpt": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg"
+      "excerpt": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/088e/live/22f01170-f97e-11f1-be5f-ddde268a644a.png"
     },
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "date": "17 Dec 2026",
+      "excerpt": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "date": "17 Dec 2026",
+      "excerpt": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
       "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "date": "16 Dec 2026",
+      "date": "17 Dec 2026",
       "excerpt": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg"
     },
@@ -225,24 +243,6 @@
       "date": "16 Dec 2026",
       "excerpt": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "New BBC licence fee plan for every household set out by culture secretary",
-      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-      "date": "16 Dec 2026",
-      "excerpt": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c56/live/176c6cd0-f98e-11f1-9271-195d8410df2e.png"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "date": "15 Dec 2026",
-      "excerpt": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg"
     }
   ]
 }
