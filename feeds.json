@@ -1,5 +1,5 @@
 {
-  "updated": "17 Dec 2026, 23:20 UTC",
+  "updated": "18 Dec 2026, 03:56 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -148,15 +148,6 @@
     {
       "source": "LSE Business Review",
       "feedId": "lse",
-      "title": "What a study of 80,000 Russian firms reveals about power, complexity and leadership change under authoritarian rule",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/17/what-a-study-of-80000-russian-firms-reveals-about-power-complexity-and-leadership-change-under-authoritarian-rule/",
-      "date": "17 Dec 2026",
-      "excerpt": "Under Vladimir Putin’s authoritarian rule, corporate leadership in Russia depends heavily on personal political connections. Anna Grosman and Tomasz Mickiewicz show that change of CEO can significantly undermine firm growth, particularly in",
-      "image": "https://blogsmedia.lse.ac.uk/blogs.dir/99/files/2026/12/Figure-1-1-1024x634.jpg"
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
       "title": "Nature-risk reporting has a data problem – can AI solve it?",
       "link": "https://blogs.lse.ac.uk/businessreview/2026/12/15/nature-risk-reporting-has-a-data-problem-can-ai-solve-it/",
       "date": "15 Dec 2026",
@@ -200,13 +191,22 @@
       "image": ""
     },
     {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Is Bitcoin, or gold, the path to a better money?",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/08/is-bitcoin-or-gold-the-path-to-a-better-money/",
+      "date": "8 Dec 2026",
+      "excerpt": "Ahead of a public event at LSE Lawrence H. White explains why Bitcoin has yet to become a commonly accepted medium of exchange. This autumn’s declines in the price of Bitcoin have been difficult for Bitcoin investors. They remind us that Bi",
+      "image": ""
+    },
+    {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "date": "17 Dec 2026",
-      "excerpt": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg"
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "date": "18 Dec 2026",
+      "excerpt": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e86/live/80c0f6b0-fa0b-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "source": "BBC Business",
@@ -220,11 +220,29 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
       "date": "17 Dec 2026",
-      "excerpt": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aad6/live/b107da70-fa22-11f1-857b-116d6e26972c.jpg"
+      "excerpt": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "date": "18 Dec 2026",
+      "excerpt": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "date": "17 Dec 2026",
+      "excerpt": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "source": "BBC Business",
@@ -234,24 +252,6 @@
       "date": "17 Dec 2026",
       "excerpt": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-      "date": "17 Dec 2026",
-      "excerpt": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "date": "17 Dec 2026",
-      "excerpt": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg"
     }
   ]
 }
