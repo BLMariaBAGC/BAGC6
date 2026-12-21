@@ -1,6 +1,24 @@
 {
-  "updated": "21 Dec 2026, 11:38 UTC",
+  "updated": "21 Dec 2026, 20:47 UTC",
   "articles": [
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "These 3 common sleep habits may be quietly aging your brain",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+      "date": "20 Dec 2026",
+      "excerpt": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs fo",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261216062030.htm",
+      "date": "20 Dec 2026",
+      "excerpt": "Scientists have identified a protein released by the brain’s immune cells that helps Parkinson’s disease spread from neuron to neuron. Blocking this protein with antibodies prevented the spread of damage in laboratory experiments, opening a",
+      "image": ""
+    },
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
@@ -8,6 +26,15 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
       "date": "18 Dec 2026",
       "excerpt": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potenti",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Losing muscle as you age could signal a 42% higher risk of dementia",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215075926.htm",
+      "date": "21 Dec 2026",
+      "excerpt": "Researchers have linked age-related muscle loss to a 42% higher risk of dementia, uncovering a potentially important warning sign of declining brain health. The findings also reveal a surprising shift in how body weight relates to dementia ",
       "image": ""
     },
     {
@@ -47,30 +74,30 @@
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "The secret to deeper, more restorative sleep may begin long before bedtime",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
-      "date": "14 Dec 2026",
-      "excerpt": "Getting more bright light during the day could be a surprisingly simple way to improve sleep at night. Researchers found that people with brighter daytime light exposure tended to fall asleep earlier, while those with more consistent light ",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "When Green Means Cheaper, Faster, and Better",
+      "link": "/2026/12/when-green-means-cheaper-faster-and-better",
+      "date": "21 Dec 2026",
+      "excerpt": "In the face of political, physical, and economic realities, low-emission approaches offer companies real competitive advantages.",
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Scientists discover the brain’s secret weapon against cancer",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
-      "date": "15 Dec 2026",
-      "excerpt": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural c",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Investment Is Pouring into AI. What Does That Mean for Everyone Else?",
+      "link": "/2026/12/investment-is-pouring-into-ai-what-does-that-mean-for-everyone-else",
+      "date": "21 Dec 2026",
+      "excerpt": "How leaders should navigate major shifts in capital allocation—and the new divide this dynamic is creating.",
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Scientists uncover a surprising reason why some children struggle with math",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
-      "date": "13 Dec 2026",
-      "excerpt": "Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as two of the strongest cognitive predictors of math skills. The findings could transfor",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "2026: The Year of Overwork and Overwhelm",
+      "link": "/2026/12/2026-the-year-of-overwork-and-overwhelm",
+      "date": "21 Dec 2026",
+      "excerpt": "Research and ideas that marked a year of stress and exhaustion—and strategies that can help.",
       "image": ""
     },
     {
@@ -110,30 +137,12 @@
       "image": ""
     },
     {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Nvidia’s Governance Crisis Is a Warning for Boards",
-      "link": "/2026/12/nvidias-governance-crisis-is-a-warning-for-boards",
-      "date": "17 Dec 2026",
-      "excerpt": "Are you sure that your board would have done anything differently?",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "AI Is Rewriting the Economics of Fraud",
-      "link": "/2026/12/ai-is-rewriting-the-economics-of-fraud",
-      "date": "17 Dec 2026",
-      "excerpt": "What leaders need to know about how fraud is changing and how they can protect their organizations.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Innovation Summit 2026: Lumen Technologies’ Kate Johnson on Reinventing Infrastructure for the AI Era",
-      "link": "/podcast/2026/12/innovation-summit-2026-lumen-technologies-kate-johnson-on-reinventing-infrastructure-for-the-ai-era",
-      "date": "17 Dec 2026",
-      "excerpt": "A conversation with the global communications services CEO about accelerating transformation by putting people first.",
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "How LSE Business Review covered 2026",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/21/how-lse-business-review-covered-2026/",
+      "date": "21 Dec 2026",
+      "excerpt": "This blog is not a newspaper. But social science is the study of our world, and that world is reflected in this blog. Some of our most popular stories are published in anticipation of, or in response to, real world events. As 2026 ends we h",
       "image": ""
     },
     {
@@ -182,18 +191,9 @@
       "image": "https://blogsmedia.lse.ac.uk/blogs.dir/99/files/2026/12/Figure-1.jpg"
     },
     {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Your most productive employee may be your most anxious",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/11/your-most-productive-employee-may-be-your-most-anxious/",
-      "date": "11 Dec 2026",
-      "excerpt": "Employers who are worried about falling output ask employees to be open about their mental health. But Grace Lordan&#8216;s interviews with professionals living with anxiety and depression show that many respond by working harder, not less,",
-      "image": ""
-    },
-    {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "title": "China vows measures against US laws to restrict AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
       "date": "21 Dec 2026",
       "excerpt": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
@@ -206,7 +206,7 @@
       "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
       "date": "21 Dec 2026",
       "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "source": "BBC Business",
