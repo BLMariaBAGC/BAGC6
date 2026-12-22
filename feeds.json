@@ -1,5 +1,5 @@
 {
-  "updated": "22 Dec 2026, 02:59 UTC",
+  "updated": "22 Dec 2026, 10:58 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -139,15 +139,6 @@
     {
       "source": "LSE Business Review",
       "feedId": "lse",
-      "title": "How LSE Business Review covered 2026",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/21/how-lse-business-review-covered-2026/",
-      "date": "21 Dec 2026",
-      "excerpt": "This blog is not a newspaper. But social science is the study of our world, and that world is reflected in this blog. Some of our most popular stories are published in anticipation of, or in response to, real world events. As 2026 ends we h",
-      "image": ""
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
       "title": "Your innovation gates are forecasts – start backtesting them",
       "link": "https://blogs.lse.ac.uk/businessreview/2026/12/18/your-innovation-gates-are-forecasts-start-backtesting-them/",
       "date": "18 Dec 2026",
@@ -191,13 +182,40 @@
       "image": "https://blogsmedia.lse.ac.uk/blogs.dir/99/files/2026/12/Figure-1.jpg"
     },
     {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Your most productive employee may be your most anxious",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/11/your-most-productive-employee-may-be-your-most-anxious/",
+      "date": "11 Dec 2026",
+      "excerpt": "Employers who are worried about falling output ask employees to be open about their mental health. But Grace Lordan&#8216;s interviews with professionals living with anxiety and depression show that many respond by working harder, not less,",
+      "image": ""
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "UK government borrows less than expected in November",
+      "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "date": "22 Dec 2026",
+      "excerpt": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png"
+    },
+    {
       "source": "BBC Business",
       "feedId": "bbc",
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "date": "22 Dec 2026",
-      "excerpt": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg"
+      "excerpt": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+      "date": "22 Dec 2026",
+      "excerpt": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg"
     },
     {
       "source": "BBC Business",
@@ -220,29 +238,11 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "date": "21 Dec 2026",
-      "excerpt": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "date": "21 Dec 2026",
-      "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "date": "21 Dec 2026",
-      "excerpt": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg"
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "date": "22 Dec 2026",
+      "excerpt": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b66/live/6d386180-fddc-11f1-b462-6bbda1ac84cb.jpg"
     }
   ]
 }
