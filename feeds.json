@@ -1,6 +1,24 @@
 {
-  "updated": "22 Dec 2026, 10:58 UTC",
+  "updated": "22 Dec 2026, 18:45 UTC",
   "articles": [
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+      "date": "21 Dec 2026",
+      "excerpt": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of t",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+      "date": "22 Dec 2026",
+      "excerpt": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive de",
+      "image": ""
+    },
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
@@ -56,21 +74,48 @@
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213035430.htm",
-      "date": "13 Dec 2026",
-      "excerpt": "Researchers estimate that nearly three-quarters of former NFL players who died between 2008 and 2023 had CTE, a degenerative brain disease associated with repeated head impacts. The striking findings reveal the potential extent of football’",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Losing the Career You Love",
+      "link": "/2026/12/losing-the-career-you-love",
+      "date": "22 Dec 2026",
+      "excerpt": "It brings a particularly desolate feeling of grief.",
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Creatine may help build muscle and strength even without exercise",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
-      "date": "13 Dec 2026",
-      "excerpt": "A 12-week study found that creatine supplementation helped middle-aged adults gain lean tissue and strength even without a structured exercise program. Those who combined creatine with exercise and dieting also experienced greater improveme",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Think Scientifically. Act with Confidence.",
+      "link": "/2026/12/think-scientifically-act-with-confidence",
+      "date": "22 Dec 2026",
+      "excerpt": "An HBR Executive Masterclass with HBS professor Stefan Thomke.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "What Does AI Really Mean for SaaS Companies?",
+      "link": "/2026/12/what-does-ai-really-mean-for-saas-companies",
+      "date": "22 Dec 2026",
+      "excerpt": "Research on where legacy firms still have an advantage—and where they don’t.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "How a Family Business Passed the Torch to Its First Non-Family CEO",
+      "link": "/podcast/2026/12/how-a-family-business-passed-the-torch-to-its-first-non-family-ceo",
+      "date": "22 Dec 2026",
+      "excerpt": "A look into how Egyptian rugmaker Oriental Weavers navigated succession, global crises, and appointing its first outside CEO.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Best of IdeaCast: The Right Way to Form New Habits",
+      "link": "/podcast/2026/12/best-of-ideacast-the-right-way-to-form-new-habits",
+      "date": "22 Dec 2026",
+      "excerpt": "Entrepreneur and author James Clear talks about how big, impressive, achievements are made with a series of small steps.",
       "image": ""
     },
     {
@@ -101,39 +146,30 @@
       "image": ""
     },
     {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Making It Safe to Speak Up About AI",
-      "link": "/2026/12/making-it-safe-to-speak-up-about-ai",
-      "date": "18 Dec 2026",
-      "excerpt": "HBS professor Amy Edmondson on how to ensure that fear doesn&#8217;t undermine your transformation efforts.",
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "The impact of financial innovations like blockchain is a matter of law",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/22/the-impact-of-financial-innovations-like-blockchain-is-a-matter-of-law/",
+      "date": "22 Dec 2026",
+      "excerpt": "Legislation and regulation can enable, constrain or mandate the adoption of financial innovation. What financial transactions are permissible and the roles financial institutions play in them are determined by law and regulation. Ousmène Ja",
       "image": ""
     },
     {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "3 M&A Earnout Traps that Can Result in Litigation",
-      "link": "/2026/12/3-ma-earnout-traps-that-can-result-in-litigation",
-      "date": "18 Dec 2026",
-      "excerpt": "Research shows that legal issues typically arise from the language of the earnout clauses and in the way they are structured.",
-      "image": ""
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Why does the same robot deliver such different returns from one factory to the next?",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/22/why-does-the-same-robot-deliver-such-different-returns-from-one-factory-to-the-next/",
+      "date": "22 Dec 2026",
+      "excerpt": "The same robot can raise productivity a little in one plant and a great deal in another. The reason may be a management decision that surveys do not seem to record, argues Tal Cohen. Each plant sets how much its robot may do alone, and that",
+      "image": "https://blogsmedia.lse.ac.uk/blogs.dir/99/files/2026/12/Figure-1-3-1024x464.jpg"
     },
     {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Leading in Your Second Language",
-      "link": "/2026/12/leading-in-your-second-language",
-      "date": "18 Dec 2026",
-      "excerpt": "Even experienced leaders can doubt themselves. Here are four mindset shifts you can make.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "How Large Companies Can Reinvigorate Growth and Value Creation",
-      "link": "/2026/12/how-large-companies-can-reinvigorate-growth-and-value-creation",
-      "date": "17 Dec 2026",
-      "excerpt": "A study of “corporate vitality” identifies 15 markers—and the management practices—that are the biggest drivers of performance.",
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "How LSE Business Review covered 2026",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/21/how-lse-business-review-covered-2026/",
+      "date": "21 Dec 2026",
+      "excerpt": "This blog is not a newspaper. But social science is the study of our world, and that world is reflected in this blog. Some of our most popular stories are published in anticipation of, or in response to, real world events. As 2026 ends we h",
       "image": ""
     },
     {
@@ -164,31 +200,22 @@
       "image": ""
     },
     {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Europe is about to agree a digital currency – citizens will have almost no way to say no",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/14/europe-is-about-to-agree-a-digital-currency-citizens-will-have-almost-no-way-to-say-no/",
-      "date": "14 Dec 2026",
-      "excerpt": "Once the digital euro is written into law, there will be very few ways to challenge it. That should concern us, argues Jorge Vila Lozano, whatever we think of the currency itself. A provisional deal gives Parliament no formal role in settin",
-      "image": ""
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "date": "22 Dec 2026",
+      "excerpt": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Emerging economies are hedging against trade fragmentation",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/14/emerging-economies-are-hedging-against-trade-fragmentation/",
-      "date": "14 Dec 2026",
-      "excerpt": "Few emerging economies are retaliating against Donald Trump’s tariffs. Most are hedging through leverage, diversification and regional integration. As a fractious G20 meets in Miami, Elitsa Garnizova, Aamer Uddin and Teodoro Crisólogo Gránd",
-      "image": "https://blogsmedia.lse.ac.uk/blogs.dir/99/files/2026/12/Figure-1.jpg"
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Your most productive employee may be your most anxious",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/11/your-most-productive-employee-may-be-your-most-anxious/",
-      "date": "11 Dec 2026",
-      "excerpt": "Employers who are worried about falling output ask employees to be open about their mental health. But Grace Lordan&#8216;s interviews with professionals living with anxiety and depression show that many respond by working harder, not less,",
-      "image": ""
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "date": "22 Dec 2026",
+      "excerpt": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
     },
     {
       "source": "BBC Business",
@@ -202,29 +229,11 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "title": "Roblox sued for 'empty promises' over child safety",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
       "date": "22 Dec 2026",
-      "excerpt": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-      "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-      "date": "22 Dec 2026",
-      "excerpt": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b3c/live/a3590c60-fdeb-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "date": "22 Dec 2026",
-      "excerpt": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg"
+      "excerpt": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg"
     },
     {
       "source": "BBC Business",
@@ -238,11 +247,11 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-      "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
       "date": "22 Dec 2026",
-      "excerpt": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b66/live/6d386180-fddc-11f1-b462-6bbda1ac84cb.jpg"
+      "excerpt": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8085/live/e4df14c0-fe06-11f1-857b-116d6e26972c.jpg"
     }
   ]
 }
