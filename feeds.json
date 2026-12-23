@@ -1,5 +1,5 @@
 {
-  "updated": "23 Dec 2026, 08:19 UTC",
+  "updated": "23 Dec 2026, 17:00 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -76,6 +76,24 @@
     {
       "source": "Harvard Business Review",
       "feedId": "hbr",
+      "title": "The B2B Acquisition Tactics Fraying Customer Trust",
+      "link": "/2026/12/the-b2b-acquisition-tactics-fraying-customer-trust",
+      "date": "23 Dec 2026",
+      "excerpt": "Stop sending sales pitches to existing customers. Start helping them solve their post-purchase challenges instead.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "Our Favorite Management Tips of 2026",
+      "link": "/2026/12/our-favorite-management-tips-of-2026",
+      "date": "23 Dec 2026",
+      "excerpt": "Ten picks from one of HBR&#8217;s most popular newsletters.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
       "title": "Losing the Career You Love",
       "link": "/2026/12/losing-the-career-you-love",
       "date": "22 Dec 2026",
@@ -125,24 +143,6 @@
       "link": "/2026/12/when-green-means-cheaper-faster-and-better",
       "date": "21 Dec 2026",
       "excerpt": "In the face of political, physical, and economic realities, low-emission approaches offer companies real competitive advantages.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "Investment Is Pouring into AI. What Does That Mean for Everyone Else?",
-      "link": "/2026/12/investment-is-pouring-into-ai-what-does-that-mean-for-everyone-else",
-      "date": "21 Dec 2026",
-      "excerpt": "How leaders should navigate major shifts in capital allocation—and the new divide this dynamic is creating.",
-      "image": ""
-    },
-    {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "2026: The Year of Overwork and Overwhelm",
-      "link": "/2026/12/2026-the-year-of-overwork-and-overwhelm",
-      "date": "21 Dec 2026",
-      "excerpt": "Research and ideas that marked a year of stress and exhaustion—and strategies that can help.",
       "image": ""
     },
     {
@@ -202,6 +202,33 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "date": "23 Dec 2026",
+      "excerpt": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "date": "23 Dec 2026",
+      "excerpt": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "date": "23 Dec 2026",
+      "excerpt": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/585e/live/b37ec420-fed3-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
       "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
       "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
       "date": "23 Dec 2026",
@@ -216,33 +243,6 @@
       "date": "22 Dec 2026",
       "excerpt": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "date": "22 Dec 2026",
-      "excerpt": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "UK government borrows less than expected in November",
-      "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "date": "22 Dec 2026",
-      "excerpt": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Roblox sued for 'empty promises' over child safety",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "date": "22 Dec 2026",
-      "excerpt": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg"
     },
     {
       "source": "BBC Business",
