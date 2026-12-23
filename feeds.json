@@ -1,5 +1,5 @@
 {
-  "updated": "23 Dec 2026, 00:09 UTC",
+  "updated": "23 Dec 2026, 08:19 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -202,6 +202,15 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "date": "23 Dec 2026",
+      "excerpt": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
       "title": "Festive 1p supermarket veg sale causes farmer fury",
       "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
       "date": "22 Dec 2026",
@@ -234,15 +243,6 @@
       "date": "22 Dec 2026",
       "excerpt": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-      "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-      "date": "22 Dec 2026",
-      "excerpt": "Many relationships start at work, despite there being a host of emotional and professional risks.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png"
     },
     {
       "source": "BBC Business",
