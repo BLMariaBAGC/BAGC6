@@ -1,5 +1,5 @@
 {
-  "updated": "23 Dec 2026, 17:00 UTC",
+  "updated": "23 Dec 2026, 22:34 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -26,6 +26,15 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
       "date": "20 Dec 2026",
       "excerpt": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs fo",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Eating less sugar early in life may protect your mental health for decades",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218221256.htm",
+      "date": "22 Dec 2026",
+      "excerpt": "A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression. People exposed to sugar restrictions throughout their f",
       "image": ""
     },
     {
@@ -62,15 +71,6 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
       "date": "15 Dec 2026",
       "excerpt": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the a",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Your voice may reveal how fast your brain and body are aging",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-      "date": "18 Dec 2026",
-      "excerpt": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech p",
       "image": ""
     },
     {
