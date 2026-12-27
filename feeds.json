@@ -1,5 +1,5 @@
 {
-  "updated": "27 Dec 2026, 18:42 UTC",
+  "updated": "27 Dec 2026, 23:29 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -202,6 +202,15 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "date": "27 Dec 2026",
+      "excerpt": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
       "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
       "date": "27 Dec 2026",
@@ -243,15 +252,6 @@
       "date": "27 Dec 2026",
       "excerpt": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1609/live/761b3f00-f8a7-11f1-94a5-a7bbb50a8a75.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "China warns of global economic chaos over US chip law",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "date": "25 Dec 2026",
-      "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
     }
   ]
 }
