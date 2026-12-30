@@ -1,6 +1,33 @@
 {
-  "updated": "30 Dec 2026, 13:40 UTC",
+  "updated": "30 Dec 2026, 20:32 UTC",
   "articles": [
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+      "date": "30 Dec 2026",
+      "excerpt": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, ",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "date": "30 Dec 2026",
+      "excerpt": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve c",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
+      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+      "date": "30 Dec 2026",
+      "excerpt": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner,",
+      "image": ""
+    },
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
@@ -47,30 +74,12 @@
       "image": ""
     },
     {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "These 3 common sleep habits may be quietly aging your brain",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
-      "date": "20 Dec 2026",
-      "excerpt": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs fo",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Autism’s many genetic causes may share a surprising biological connection",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
-      "date": "26 Dec 2026",
-      "excerpt": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays, potent",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
-      "date": "24 Dec 2026",
-      "excerpt": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential ne",
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
+      "title": "The 10 Most Popular HBR Articles of December 2026",
+      "link": "/2026/12/the-10-most-popular-hbr-articles-of-december-2026",
+      "date": "30 Dec 2026",
+      "excerpt": "Top reads on building risk tolerance, clarifying corporate strategy, managing workplace interruptions, and more.",
       "image": ""
     },
     {
@@ -137,15 +146,6 @@
       "image": ""
     },
     {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "The B2B Acquisition Tactics Fraying Customer Trust",
-      "link": "/2026/12/the-b2b-acquisition-tactics-fraying-customer-trust",
-      "date": "23 Dec 2026",
-      "excerpt": "Stop sending sales pitches to existing customers. Start helping them solve their post-purchase challenges instead.",
-      "image": ""
-    },
-    {
       "source": "LSE Business Review",
       "feedId": "lse",
       "title": "Why value-for-money should be the Bank of England’s new year resolution for 2027",
@@ -202,11 +202,20 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
       "date": "30 Dec 2026",
       "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad76/live/e21e95e0-0440-11f2-867a-3f6d23f2a099.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "date": "30 Dec 2026",
+      "excerpt": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg"
     },
     {
       "source": "BBC Business",
@@ -243,15 +252,6 @@
       "date": "30 Dec 2026",
       "excerpt": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "date": "28 Dec 2026",
-      "excerpt": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg"
     }
   ]
 }
