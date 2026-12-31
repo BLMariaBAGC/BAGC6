@@ -1,5 +1,5 @@
 {
-  "updated": "31 Dec 2026, 11:55 UTC",
+  "updated": "31 Dec 2026, 19:31 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -76,6 +76,15 @@
     {
       "source": "Harvard Business Review",
       "feedId": "hbr",
+      "title": "7 Things to Stop Doing in 2027",
+      "link": "/2026/12/7-things-to-stop-doing-in-2027",
+      "date": "31 Dec 2026",
+      "excerpt": "The practices that will hinder your company’s innovation, agility, and growth.",
+      "image": ""
+    },
+    {
+      "source": "Harvard Business Review",
+      "feedId": "hbr",
       "title": "The 10 Most Popular HBR Articles of December 2026",
       "link": "/2026/12/the-10-most-popular-hbr-articles-of-december-2026",
       "date": "30 Dec 2026",
@@ -137,15 +146,6 @@
       "image": ""
     },
     {
-      "source": "Harvard Business Review",
-      "feedId": "hbr",
-      "title": "The 10 Most Popular HBR Articles of 2026",
-      "link": "/2026/12/the-10-most-popular-hbr-articles-of-2026",
-      "date": "24 Dec 2026",
-      "excerpt": "A look back at what mattered most to business leaders this year.",
-      "image": ""
-    },
-    {
       "source": "LSE Business Review",
       "feedId": "lse",
       "title": "Why value-for-money should be the Bank of England’s new year resolution for 2027",
@@ -202,11 +202,29 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
+      "title": "Why has the US banned Chinese cars?",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "date": "31 Dec 2026",
+      "excerpt": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "date": "31 Dec 2026",
+      "excerpt": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
       "title": "Household energy bills forecast to fall in spring - but by just 1%",
       "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
       "date": "31 Dec 2026",
       "excerpt": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
       "source": "BBC Business",
@@ -229,29 +247,11 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "date": "30 Dec 2026",
-      "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
       "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
       "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
       "date": "31 Dec 2026",
       "excerpt": "Questions are being raised about Britain's energy security and the system's increasing cost.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "date": "31 Dec 2026",
-      "excerpt": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
     }
   ]
 }
