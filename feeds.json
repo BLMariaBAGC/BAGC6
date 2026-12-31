@@ -1,5 +1,5 @@
 {
-  "updated": "30 Dec 2026, 20:32 UTC",
+  "updated": "31 Dec 2026, 02:07 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -148,33 +148,6 @@
     {
       "source": "LSE Business Review",
       "feedId": "lse",
-      "title": "Why value-for-money should be the Bank of England’s new year resolution for 2027",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/30/why-value-for-money-should-be-the-bank-of-englands-new-year-resolution-for-2027/",
-      "date": "30 Dec 2026",
-      "excerpt": "Britain&#8217;s quantitative easing programme proved considerably more expensive than those of other major central banks. Costas Milas and Christopher Mahon examine how the Bank of England&#8217;s narrow remit shaped its decisions, encourag",
-      "image": "https://blogsmedia.lse.ac.uk/blogs.dir/99/files/2026/12/Figure-1-4.jpg"
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Consumer rating agencies should score your driving just as they do your credit",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/30/consumer-rating-agencies-should-score-your-driving-just-as-they-do-your-credit/",
-      "date": "30 Dec 2026",
-      "excerpt": "Data about how you drive your car has become valuable to everyone except you. Insurers score how you drive, but you cannot see the score, learn how it was built, or challenge it. Robert L. Oprisko argues that the future of telematics is not",
-      "image": ""
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
-      "title": "Beyond AI adoption: making work more inclusive and productive in 2027",
-      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/30/beyond-ai-adoption-making-work-more-inclusive-and-productive-in-2027/",
-      "date": "30 Dec 2026",
-      "excerpt": "Workplace AI use has more than doubled since 2024, from 29 per cent to 74 per cent. Drawing on three years of survey data, Hitoshi Nishimura, Daniel Jolles and Grace Lordan write that the organisations that succeed with AI will be those tha",
-      "image": ""
-    },
-    {
-      "source": "LSE Business Review",
-      "feedId": "lse",
       "title": "Moving production won’t reduce supply chain risk as much as you might think",
       "link": "https://blogs.lse.ac.uk/businessreview/2026/12/28/moving-production-wont-reduce-supply-chain-risk-as-much-as-you-might-think/",
       "date": "28 Dec 2026",
@@ -200,6 +173,33 @@
       "image": ""
     },
     {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Why does the same robot deliver such different returns from one factory to the next?",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/22/why-does-the-same-robot-deliver-such-different-returns-from-one-factory-to-the-next/",
+      "date": "22 Dec 2026",
+      "excerpt": "The same robot can raise productivity a little in one plant and a great deal in another. The reason may be a management decision that surveys do not seem to record, argues Tal Cohen. Each plant sets how much its robot may do alone, and that",
+      "image": "https://blogsmedia.lse.ac.uk/blogs.dir/99/files/2026/12/Figure-1-3-1024x464.jpg"
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "How LSE Business Review covered 2026",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/21/how-lse-business-review-covered-2026/",
+      "date": "21 Dec 2026",
+      "excerpt": "This blog is not a newspaper. But social science is the study of our world, and that world is reflected in this blog. Some of our most popular stories are published in anticipation of, or in response to, real world events. As 2026 ends we h",
+      "image": ""
+    },
+    {
+      "source": "LSE Business Review",
+      "feedId": "lse",
+      "title": "Your innovation gates are forecasts – start backtesting them",
+      "link": "https://blogs.lse.ac.uk/businessreview/2026/12/18/your-innovation-gates-are-forecasts-start-backtesting-them/",
+      "date": "18 Dec 2026",
+      "excerpt": "Innovation gates are decision points at which organisations determine whether projects should receive further investment. Drawing on his experience in pharmaceutical R&amp;D, David Adler argues that organisations should make the forecasts u",
+      "image": ""
+    },
+    {
       "source": "BBC Business",
       "feedId": "bbc",
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
@@ -207,6 +207,24 @@
       "date": "30 Dec 2026",
       "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "date": "31 Dec 2026",
+      "excerpt": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "source": "BBC Business",
+      "feedId": "bbc",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "date": "31 Dec 2026",
+      "excerpt": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
     },
     {
       "source": "BBC Business",
@@ -234,24 +252,6 @@
       "date": "30 Dec 2026",
       "excerpt": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "Discount retailer Poundstretcher on brink of administration",
-      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "date": "29 Dec 2026",
-      "excerpt": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg"
-    },
-    {
-      "source": "BBC Business",
-      "feedId": "bbc",
-      "title": "India's biggest corporate feuds that went public in 2026",
-      "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-      "date": "30 Dec 2026",
-      "excerpt": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg"
     }
   ]
 }
