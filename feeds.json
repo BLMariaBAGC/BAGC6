@@ -1,5 +1,5 @@
 {
-  "updated": "01 Jan 2027, 09:18 UTC",
+  "updated": "01 Jan 2027, 17:55 UTC",
   "articles": [
     {
       "source": "ScienceDaily",
@@ -49,6 +49,15 @@
     {
       "source": "ScienceDaily",
       "feedId": "sciencedaily",
+      "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+      "date": "1 Jan 2027",
+      "excerpt": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new",
+      "image": ""
+    },
+    {
+      "source": "ScienceDaily",
+      "feedId": "sciencedaily",
       "title": "How just 20 minutes of meditation could help you make fewer mistakes",
       "link": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
       "date": "28 Dec 2026",
@@ -62,15 +71,6 @@
       "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
       "date": "21 Dec 2026",
       "excerpt": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of t",
-      "image": ""
-    },
-    {
-      "source": "ScienceDaily",
-      "feedId": "sciencedaily",
-      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-      "date": "22 Dec 2026",
-      "excerpt": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive de",
       "image": ""
     },
     {
@@ -202,11 +202,11 @@
     {
       "source": "BBC Business",
       "feedId": "bbc",
-      "title": "Energy bills rise for millions as new price cap kicks in",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
       "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
       "date": "1 Jan 2027",
-      "excerpt": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg"
+      "excerpt": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg"
     },
     {
       "source": "BBC Business",
